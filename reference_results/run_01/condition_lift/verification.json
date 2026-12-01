@@ -1,0 +1,10 @@
+{
+  "reference_archive_sha256": "874237979647dc9d707ef937026496649ca3af666496485ef334a4bbbd1b1dc4",
+  "test_input": "complete single-run ZIP",
+  "exit_code": 0,
+  "csv_fields_compared": 448991,
+  "comparison": "passed",
+  "comparison_numeric_tolerance": 1e-12,
+  "windows_batch_tested": false,
+  "repository_files_overwritten": false
+}
