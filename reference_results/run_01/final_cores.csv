@@ -1,0 +1,3596 @@
+target,transition,index,core,size,support,distinct_support
+3,deactivation,0,175,1,104,104
+3,deactivation,1,27 29 30 33 34 37 38 44 48 55,10,27,27
+16,activation,0,27 35,2,9698,9698
+16,activation,1,29 34 40,3,2758,2758
+16,activation,2,30 45,2,3271,3271
+16,activation,3,42 44 48,3,1376,1376
+16,activation,4,26 44 48,3,1136,1136
+16,activation,5,33 43,2,1180,1180
+16,activation,6,38 48 55,3,1112,1112
+16,deactivation,0,51,1,569,569
+16,deactivation,1,22,1,669,669
+16,deactivation,2,43,1,363,363
+16,deactivation,3,39,1,729,729
+16,deactivation,4,50,1,319,319
+16,deactivation,5,37,1,672,672
+16,deactivation,6,31,1,35,35
+16,deactivation,7,89,1,2,2
+16,deactivation,8,28,1,79,79
+16,deactivation,9,58,1,110,110
+16,deactivation,10,170,1,140,140
+16,deactivation,11,88,1,18,18
+16,deactivation,12,68,1,21,21
+16,deactivation,13,74,1,19,19
+16,deactivation,14,90,1,215,215
+16,deactivation,15,77,1,58,58
+16,deactivation,16,47,1,75,75
+16,deactivation,17,17,1,36,36
+16,deactivation,18,95,1,17,17
+16,deactivation,19,36,1,28,28
+16,deactivation,20,52,1,69,69
+16,deactivation,21,27 40,2,186,186
+16,deactivation,22,40 45,2,506,506
+16,deactivation,23,27 38,2,417,417
+16,deactivation,24,38 45,2,176,176
+16,deactivation,25,100,1,7,7
+16,deactivation,26,30 40,2,317,317
+16,deactivation,27,21,1,10,10
+16,deactivation,28,27 29,2,60,60
+16,deactivation,29,34 48,2,98,98
+16,deactivation,30,29 48,2,274,274
+16,deactivation,31,29 38,2,42,42
+16,deactivation,32,59,1,40,40
+16,deactivation,33,54,1,162,162
+16,deactivation,34,26 27,2,231,231
+16,deactivation,35,26 40,2,91,91
+16,deactivation,36,26 29,2,39,39
+16,deactivation,37,20,1,10,10
+16,deactivation,38,87,1,70,70
+16,deactivation,39,99,1,27,27
+16,deactivation,40,34 45,2,33,33
+16,deactivation,41,67,1,25,25
+16,deactivation,42,169,1,147,147
+16,deactivation,43,26 45,2,100,100
+16,deactivation,44,85,1,30,30
+16,deactivation,45,38 40,2,19,19
+16,deactivation,46,104,1,8,8
+16,deactivation,47,71,1,14,14
+16,deactivation,48,53,1,29,29
+16,deactivation,49,26 30,2,59,59
+16,deactivation,50,115,1,7,7
+16,deactivation,51,149,1,18,18
+16,deactivation,52,26 48,2,92,92
+16,deactivation,53,38 152,2,1,1
+16,deactivation,54,27 34,2,20,20
+16,deactivation,55,103,1,3,3
+16,deactivation,56,27 48,2,26,26
+16,deactivation,57,105,1,6,6
+16,deactivation,58,32,1,14,14
+16,deactivation,59,93,1,3,3
+16,deactivation,60,82,1,32,32
+16,deactivation,61,29 44,2,70,70
+16,deactivation,62,44 45,2,59,59
+16,deactivation,63,34 44,2,294,294
+16,deactivation,64,38 44,2,19,19
+16,deactivation,65,40 44,2,39,39
+16,deactivation,66,26 44,2,39,39
+16,deactivation,67,76,1,10,10
+16,deactivation,68,48 111,2,1,1
+16,deactivation,69,81,1,4,4
+16,deactivation,70,66,1,36,36
+16,deactivation,71,158,1,3,3
+16,deactivation,72,30 38,2,99,99
+16,deactivation,73,27 30,2,66,66
+16,deactivation,74,83,1,7,7
+16,deactivation,75,64,1,9,9
+16,deactivation,76,94,1,5,5
+16,deactivation,77,27 44,2,3,3
+16,deactivation,78,69,1,11,11
+16,deactivation,79,65,1,7,7
+16,deactivation,80,92,1,2,2
+16,deactivation,81,40 48,2,43,43
+16,deactivation,82,27 45,2,12,12
+16,deactivation,83,35 45,2,72,72
+16,deactivation,84,35 40,2,33,33
+16,deactivation,85,26 35,2,276,276
+16,deactivation,86,35 48,2,9,9
+16,deactivation,87,35 38,2,268,268
+16,deactivation,88,29 35,2,30,30
+16,deactivation,89,114,1,5,5
+16,deactivation,90,33 34,2,80,80
+16,deactivation,91,26 33,2,176,176
+16,deactivation,92,33 45,2,42,42
+16,deactivation,93,33 55,2,93,93
+16,deactivation,94,33 35,2,211,211
+16,deactivation,95,27 33,2,186,186
+16,deactivation,96,33 38,2,343,343
+16,deactivation,97,33 40,2,33,33
+16,deactivation,98,30 33,2,28,28
+16,deactivation,99,178,1,4,4
+16,deactivation,100,112,1,2,2
+16,deactivation,101,173,1,3,3
+16,deactivation,102,30 55,2,458,458
+16,deactivation,103,45 55,2,306,306
+16,deactivation,104,38 55,2,54,54
+16,deactivation,105,34 55,2,33,33
+16,deactivation,106,27 55,2,48,48
+16,deactivation,107,44 55,2,51,51
+16,deactivation,108,35 55,2,26,26
+16,deactivation,109,33 34 40,3,21,21
+16,deactivation,110,34 42,2,70,70
+16,deactivation,111,38 42,2,18,18
+16,deactivation,112,29 42,2,38,38
+16,deactivation,113,42 48,2,54,54
+16,deactivation,114,35 42,2,47,47
+16,deactivation,115,33 42,2,81,81
+16,deactivation,116,42 55,2,6,6
+16,deactivation,117,26 42,2,27,27
+16,deactivation,118,27 42,2,17,17
+16,deactivation,119,30 42,2,20,20
+16,deactivation,120,33 44 48 87 88,5,2,2
+16,deactivation,121,38 48,2,83,83
+16,deactivation,122,33 44 137,3,1,1
+16,deactivation,123,26 34,2,2,2
+16,deactivation,124,40 42,2,10,10
+16,deactivation,125,42 45,2,6,6
+16,deactivation,126,27 116,2,1,1
+16,deactivation,127,30 35,2,4,4
+16,deactivation,128,175,1,1,1
+16,deactivation,129,179,1,1,1
+16,deactivation,130,154,1,1,1
+16,deactivation,131,29 45,2,6,6
+16,deactivation,132,34 35,2,7,7
+16,deactivation,133,143,1,2,2
+16,deactivation,134,147,1,3,3
+16,deactivation,135,35 44,2,3,3
+16,deactivation,136,55 70,2,1,1
+16,deactivation,137,29 30,2,11,11
+16,deactivation,138,155,1,1,1
+16,deactivation,139,144,1,1,1
+16,deactivation,140,23,1,3,3
+16,deactivation,141,177,1,1,1
+16,deactivation,142,22 27 29 33 39,5,1,1
+16,deactivation,143,29 48 55,3,3,3
+16,deactivation,144,102,1,1,1
+16,deactivation,145,48 55,2,11,11
+16,deactivation,146,29 33,2,22,22
+16,deactivation,147,33 44 48,3,3,3
+16,deactivation,148,33 44,2,52,52
+16,deactivation,149,33 48,2,23,23
+16,deactivation,150,34 40,2,12,12
+16,deactivation,151,42,1,215,215
+16,deactivation,152,42 44,2,15,15
+16,deactivation,153,33,1,793,793
+16,deactivation,154,55,1,132,132
+16,deactivation,155,26 55,2,6,6
+16,deactivation,156,29 34,2,23,23
+16,deactivation,157,44 48,2,42,42
+16,deactivation,158,35,1,326,326
+16,deactivation,159,30 44,2,8,8
+16,deactivation,160,44,1,361,361
+16,deactivation,161,26,1,324,324
+16,deactivation,162,29,1,176,176
+16,deactivation,163,34,1,288,288
+16,deactivation,164,30 34,2,7,7
+16,deactivation,165,30,1,112,112
+16,deactivation,166,38,1,276,276
+16,deactivation,167,40,1,142,142
+16,deactivation,168,48,1,220,220
+16,deactivation,169,27,1,277,277
+16,deactivation,170,45,1,105,105
+16,deactivation,171,29 40,2,1,1
+17,activation,0,16 49,2,344,344
+17,activation,1,26 27 30 34 35 36 37 38 39 40 44 45 49 51 55 90 121,17,2,2
+17,deactivation,0,33,1,46,46
+17,deactivation,1,27,1,29,29
+17,deactivation,2,37,1,6,6
+17,deactivation,3,22,1,7,7
+17,deactivation,4,39,1,7,7
+17,deactivation,5,51,1,2,2
+17,deactivation,6,170,1,7,7
+17,deactivation,7,38,1,17,17
+17,deactivation,8,16,1,21,21
+17,deactivation,9,34,1,7,7
+17,deactivation,10,44,1,4,4
+17,deactivation,11,26,1,14,14
+17,deactivation,12,53,1,4,4
+17,deactivation,13,43,1,4,4
+17,deactivation,14,48,1,4,4
+17,deactivation,15,57,1,2,2
+17,deactivation,16,40,1,2,2
+17,deactivation,17,41,1,1,1
+17,deactivation,18,169,1,3,3
+17,deactivation,19,29,1,1,1
+17,deactivation,20,90,1,3,3
+17,deactivation,21,45,1,2,2
+17,deactivation,22,35,1,10,10
+17,deactivation,23,55,1,4,4
+17,deactivation,24,69,1,1,1
+17,deactivation,25,49 64,2,1,1
+17,deactivation,26,49,1,11,11
+18,activation,0,16 40 49 55,4,13,13
+18,deactivation,0,49,1,3,3
+18,deactivation,1,26,1,2,2
+18,deactivation,2,33,1,2,2
+20,activation,0,16 49,2,100,100
+20,deactivation,0,16,1,100,100
+21,activation,0,16 49,2,147,147
+21,activation,1,27 29 30 33 34 37 38 43 44 48 50 55 175,13,2,2
+21,deactivation,0,55,1,37,37
+21,deactivation,1,49,1,55,55
+21,deactivation,2,16,1,27,27
+21,deactivation,3,38 99,2,2,2
+21,deactivation,4,40 45,2,14,14
+21,deactivation,5,48,1,5,5
+21,deactivation,6,33,1,7,7
+22,activation,0,26 27,2,6193,6193
+22,activation,1,44,1,1443,1443
+22,deactivation,0,27,1,1181,1181
+22,deactivation,1,36,1,11,11
+22,deactivation,2,49,1,574,574
+22,deactivation,3,16,1,672,672
+22,deactivation,4,38,1,967,967
+22,deactivation,5,39,1,598,598
+22,deactivation,6,35,1,1064,1064
+22,deactivation,7,30,1,410,410
+22,deactivation,8,29,1,101,101
+22,deactivation,9,90,1,3,3
+22,deactivation,10,40,1,63,63
+22,deactivation,11,48,1,85,85
+22,deactivation,12,51,1,74,74
+22,deactivation,13,45,1,367,367
+22,deactivation,14,55,1,57,57
+22,deactivation,15,54,1,56,56
+22,deactivation,16,43,1,77,77
+22,deactivation,17,169,1,17,17
+22,deactivation,18,50,1,43,43
+22,deactivation,19,77,1,15,15
+22,deactivation,20,71,1,5,5
+22,deactivation,21,83,1,9,9
+22,deactivation,22,42,1,53,53
+22,deactivation,23,26 115,2,4,4
+22,deactivation,24,116,1,1,1
+22,deactivation,25,73,1,1,1
+22,deactivation,26,47,1,19,19
+22,deactivation,27,59,1,22,22
+22,deactivation,28,170,1,14,14
+22,deactivation,29,103,1,3,3
+22,deactivation,30,58,1,20,20
+22,deactivation,31,26 65,2,4,4
+22,deactivation,32,32,1,1,1
+22,deactivation,33,53,1,5,5
+22,deactivation,34,52,1,9,9
+22,deactivation,35,67,1,4,4
+22,deactivation,36,74,1,10,10
+22,deactivation,37,60,1,7,7
+22,deactivation,38,82,1,3,3
+22,deactivation,39,104,1,2,2
+22,deactivation,40,41,1,6,6
+22,deactivation,41,28,1,3,3
+22,deactivation,42,63,1,2,2
+22,deactivation,43,87,1,3,3
+22,deactivation,44,69,1,4,4
+22,deactivation,45,94,1,1,1
+22,deactivation,46,97,1,2,2
+22,deactivation,47,105,1,1,1
+22,deactivation,48,95,1,1,1
+22,deactivation,49,68,1,1,1
+22,deactivation,50,76,1,2,2
+22,deactivation,51,66,1,2,2
+22,deactivation,52,17 26,2,1,1
+22,deactivation,53,57,1,1,1
+22,deactivation,54,26,1,138,138
+23,activation,0,16 49,2,70,70
+23,deactivation,0,49,1,70,70
+26,activation,0,33 35,2,3565,3565
+26,activation,1,16 48 49,3,3008,3008
+26,activation,2,16 29 49,3,1111,1111
+26,activation,3,30 44,2,282,282
+26,activation,4,27 45 55,3,5161,5161
+26,deactivation,0,35,1,623,623
+26,deactivation,1,30,1,510,510
+26,deactivation,2,51,1,339,339
+26,deactivation,3,37,1,494,494
+26,deactivation,4,42,1,317,317
+26,deactivation,5,85,1,38,38
+26,deactivation,6,90,1,323,323
+26,deactivation,7,20,1,5,5
+26,deactivation,8,28,1,84,84
+26,deactivation,9,52,1,24,24
+26,deactivation,10,66,1,36,36
+26,deactivation,11,58,1,107,107
+26,deactivation,12,169,1,117,117
+26,deactivation,13,17,1,13,13
+26,deactivation,14,50,1,215,215
+26,deactivation,15,170,1,112,112
+26,deactivation,16,31,1,51,51
+26,deactivation,17,67,1,34,34
+26,deactivation,18,149,1,9,9
+26,deactivation,19,53,1,16,16
+26,deactivation,20,36,1,23,23
+26,deactivation,21,115,1,4,4
+26,deactivation,22,173,1,12,12
+26,deactivation,23,77,1,65,65
+26,deactivation,24,21,1,12,12
+26,deactivation,25,60,1,5,5
+26,deactivation,26,47,1,31,31
+26,deactivation,27,43,1,289,289
+26,deactivation,28,57,1,9,9
+26,deactivation,29,86,1,7,7
+26,deactivation,30,54,1,41,41
+26,deactivation,31,83,1,5,5
+26,deactivation,32,27 49,2,572,572
+26,deactivation,33,69,1,9,9
+26,deactivation,34,16 102,2,1,1
+26,deactivation,35,64,1,3,3
+26,deactivation,36,16 95,2,9,9
+26,deactivation,37,59,1,10,10
+26,deactivation,38,49 94,2,4,4
+26,deactivation,39,101,1,9,9
+26,deactivation,40,27 40,2,228,228
+26,deactivation,41,104,1,9,9
+26,deactivation,42,40 45,2,612,612
+26,deactivation,43,27 45,2,7,7
+26,deactivation,44,88,1,10,10
+26,deactivation,45,82,1,13,13
+26,deactivation,46,74,1,3,3
+26,deactivation,47,16 143,2,1,1
+26,deactivation,48,68,1,8,8
+26,deactivation,49,41,1,2,2
+26,deactivation,50,175,1,9,9
+26,deactivation,51,16 92,2,3,3
+26,deactivation,52,56,1,1,1
+26,deactivation,53,76,1,7,7
+26,deactivation,54,27 118,2,8,8
+26,deactivation,55,114,1,4,4
+26,deactivation,56,44 55,2,13,13
+26,deactivation,57,87,1,77,77
+26,deactivation,58,16 44,2,355,355
+26,deactivation,59,44 49,2,180,180
+26,deactivation,60,44 45,2,29,29
+26,deactivation,61,27 44,2,9,9
+26,deactivation,62,49 55,2,27,27
+26,deactivation,63,16 55,2,78,78
+26,deactivation,64,33 45,2,125,125
+26,deactivation,65,33 49,2,920,920
+26,deactivation,66,33 55,2,17,17
+26,deactivation,67,27 33,2,253,253
+26,deactivation,68,33 44,2,25,25
+26,deactivation,69,33 40,2,55,55
+26,deactivation,70,33 100,2,1,1
+26,deactivation,71,33 103,2,2,2
+26,deactivation,72,33 63,2,2,2
+26,deactivation,73,33 187,2,1,1
+26,deactivation,74,16 39,2,320,320
+26,deactivation,75,22,1,1031,1031
+26,deactivation,76,27 39,2,153,153
+26,deactivation,77,39 49,2,148,148
+26,deactivation,78,18 39,2,1,1
+26,deactivation,79,33 39,2,92,92
+26,deactivation,80,39 40,2,33,33
+26,deactivation,81,39 44,2,5,5
+26,deactivation,82,16 40,2,893,893
+26,deactivation,83,16 45 49,3,270,270
+26,deactivation,84,40 44 45 55,4,33,33
+26,deactivation,85,39 45,2,20,20
+26,deactivation,86,45 96,2,3,3
+26,deactivation,87,97,1,4,4
+26,deactivation,88,89,1,2,2
+26,deactivation,89,16 48,2,167,167
+26,deactivation,90,40 48,2,105,105
+26,deactivation,91,44 48,2,44,44
+26,deactivation,92,48 49,2,50,50
+26,deactivation,93,27 48,2,5,5
+26,deactivation,94,33 48,2,8,8
+26,deactivation,95,16 29,2,122,122
+26,deactivation,96,27 29,2,36,36
+26,deactivation,97,29 33,2,16,16
+26,deactivation,98,29 49,2,41,41
+26,deactivation,99,29 39,2,18,18
+26,deactivation,100,29 44,2,5,5
+26,deactivation,101,29 45,2,10,10
+26,deactivation,102,16 99,2,6,6
+26,deactivation,103,39 55,2,3,3
+26,deactivation,104,16 105,2,1,1
+26,deactivation,105,23 49,2,1,1
+26,deactivation,106,29 48,2,2,2
+26,deactivation,107,29,1,48,48
+26,deactivation,108,48,1,48,48
+26,deactivation,109,45 55,2,5,5
+26,deactivation,110,16 27,2,14,14
+26,deactivation,111,45 49,2,4,4
+26,deactivation,112,39,1,115,115
+26,deactivation,113,33,1,120,120
+26,deactivation,114,16 33,2,53,53
+26,deactivation,115,55,1,19,19
+26,deactivation,116,44,1,74,74
+26,deactivation,117,40 44,2,6,6
+26,deactivation,118,45,1,14,14
+26,deactivation,119,16 45,2,6,6
+26,deactivation,120,40,1,32,32
+26,deactivation,121,27,1,25,25
+26,deactivation,122,49,1,154,154
+26,deactivation,123,16 49,2,8,8
+26,deactivation,124,16,1,191,191
+26,deactivation,125,40 49,2,3,3
+26,deactivation,126,27 55,2,1,1
+27,activation,0,29 49,2,2629,2629
+27,activation,1,16 51,2,2240,2240
+27,activation,2,40 55,2,3957,3957
+27,activation,3,30 33,2,1827,1827
+27,activation,4,26 33 34 38 39 49,6,1549,1549
+27,deactivation,0,43,1,274,274
+27,deactivation,1,28,1,69,69
+27,deactivation,2,22,1,947,947
+27,deactivation,3,37,1,458,458
+27,deactivation,4,90,1,411,411
+27,deactivation,5,26,1,458,458
+27,deactivation,6,30,1,580,580
+27,deactivation,7,170,1,96,96
+27,deactivation,8,64,1,5,5
+27,deactivation,9,54,1,197,197
+27,deactivation,10,47,1,58,58
+27,deactivation,11,50,1,164,164
+27,deactivation,12,48,1,301,301
+27,deactivation,13,42,1,288,288
+27,deactivation,14,39,1,858,858
+27,deactivation,15,58,1,43,43
+27,deactivation,16,169,1,100,100
+27,deactivation,17,29,1,220,220
+27,deactivation,18,101,1,9,9
+27,deactivation,19,173,1,29,29
+27,deactivation,20,118,1,4,4
+27,deactivation,21,36,1,27,27
+27,deactivation,22,66,1,33,33
+27,deactivation,23,149,1,8,8
+27,deactivation,24,53,1,9,9
+27,deactivation,25,102,1,6,6
+27,deactivation,26,51,1,312,312
+27,deactivation,27,68,1,5,5
+27,deactivation,28,33 55,2,255,255
+27,deactivation,29,16 33,2,1401,1401
+27,deactivation,30,33 49,2,933,933
+27,deactivation,31,174,1,4,4
+27,deactivation,32,59,1,29,29
+27,deactivation,33,96,1,11,11
+27,deactivation,34,52,1,16,16
+27,deactivation,35,17,1,14,14
+27,deactivation,36,31,1,29,29
+27,deactivation,37,99,1,13,13
+27,deactivation,38,77,1,8,8
+27,deactivation,39,32,1,5,5
+27,deactivation,40,85,1,9,9
+27,deactivation,41,83,1,11,11
+27,deactivation,42,115,1,9,9
+27,deactivation,43,16 55,2,196,196
+27,deactivation,44,49 55,2,291,291
+27,deactivation,45,69,1,14,14
+27,deactivation,46,33 76,2,4,4
+27,deactivation,47,60,1,3,3
+27,deactivation,48,94,1,5,5
+27,deactivation,49,16 74,2,13,13
+27,deactivation,50,38 55,2,95,95
+27,deactivation,51,16 38,2,230,230
+27,deactivation,52,38 49,2,203,203
+27,deactivation,53,38 175,2,2,2
+27,deactivation,54,16 40,2,352,352
+27,deactivation,55,40 154,2,1,1
+27,deactivation,56,34 40,2,24,24
+27,deactivation,57,38 40,2,43,43
+27,deactivation,58,45,1,87,87
+27,deactivation,59,40 49,2,250,250
+27,deactivation,60,33 40,2,89,89
+27,deactivation,61,33 34 38,3,30,30
+27,deactivation,62,49 111,2,1,1
+27,deactivation,63,16 88,2,6,6
+27,deactivation,64,34 49,2,136,136
+27,deactivation,65,57,1,10,10
+27,deactivation,66,87,1,60,60
+27,deactivation,67,81,1,4,4
+27,deactivation,68,33 103,2,1,1
+27,deactivation,69,100,1,2,2
+27,deactivation,70,92,1,1,1
+27,deactivation,71,33 147,2,2,2
+27,deactivation,72,16 34,2,19,19
+27,deactivation,73,63,1,1,1
+27,deactivation,74,33 38,2,7,7
+27,deactivation,75,33 34,2,8,8
+27,deactivation,76,40,1,17,17
+27,deactivation,77,38,1,11,11
+27,deactivation,78,55,1,18,18
+27,deactivation,79,34,1,28,28
+27,deactivation,80,33,1,118,118
+27,deactivation,81,49,1,117,117
+27,deactivation,82,16 49,2,10,10
+27,deactivation,83,16,1,174,174
+28,activation,0,16 33,2,734,734
+28,activation,1,26 49 55,3,1061,1061
+28,activation,2,30 34 44,3,450,450
+28,deactivation,0,35,1,169,169
+28,deactivation,1,22,1,514,514
+28,deactivation,2,45,1,68,68
+28,deactivation,3,50,1,33,33
+28,deactivation,4,43,1,36,36
+28,deactivation,5,105,1,1,1
+28,deactivation,6,170,1,8,8
+28,deactivation,7,55,1,49,49
+28,deactivation,8,33,1,124,124
+28,deactivation,9,29,1,20,20
+28,deactivation,10,169,1,2,2
+28,deactivation,11,48,1,9,9
+28,deactivation,12,27 49,2,24,24
+28,deactivation,13,27 45 55,3,2,2
+28,deactivation,14,26 27,2,8,8
+28,deactivation,15,54,1,8,8
+28,deactivation,16,16 27,2,24,24
+28,deactivation,17,30 40,2,48,48
+28,deactivation,18,26 30,2,9,9
+28,deactivation,19,30 49,2,11,11
+28,deactivation,20,16 38,2,49,49
+28,deactivation,21,27 38,2,8,8
+28,deactivation,22,38 49,2,27,27
+28,deactivation,23,99,1,4,4
+28,deactivation,24,26 71,2,1,1
+28,deactivation,25,58,1,8,8
+28,deactivation,26,27 40,2,8,8
+28,deactivation,27,16 26,2,28,28
+28,deactivation,28,97,1,1,1
+28,deactivation,29,47,1,4,4
+28,deactivation,30,44,1,2,2
+28,deactivation,31,27 65,2,1,1
+28,deactivation,32,26 40,2,6,6
+28,deactivation,33,34,1,1,1
+28,deactivation,34,74,1,1,1
+28,deactivation,35,52,1,8,8
+28,deactivation,36,96,1,2,2
+28,deactivation,37,66,1,3,3
+28,deactivation,38,30 38,2,12,12
+28,deactivation,39,37,1,2,2
+28,deactivation,40,17,1,2,2
+28,deactivation,41,31,1,4,4
+28,deactivation,42,59,1,3,3
+28,deactivation,43,83,1,3,3
+28,deactivation,44,85,1,4,4
+28,deactivation,45,36,1,2,2
+28,deactivation,46,16 40,2,7,7
+28,deactivation,47,51,1,32,32
+28,deactivation,48,27 30,2,10,10
+28,deactivation,49,82,1,2,2
+28,deactivation,50,87,1,3,3
+28,deactivation,51,42,1,49,49
+28,deactivation,52,118,1,2,2
+28,deactivation,53,38 92,2,1,1
+28,deactivation,54,38 40,2,1,1
+28,deactivation,55,49 53,2,1,1
+28,deactivation,56,115,1,1,1
+28,deactivation,57,63,1,2,2
+28,deactivation,58,16 30,2,5,5
+28,deactivation,59,175,1,1,1
+28,deactivation,60,40,1,6,6
+28,deactivation,61,26 49,2,7,7
+28,deactivation,62,38,1,64,64
+28,deactivation,63,30,1,12,12
+28,deactivation,64,16,1,54,54
+28,deactivation,65,27,1,67,67
+28,deactivation,66,26,1,41,41
+28,deactivation,67,49,1,42,42
+29,activation,0,16 49,2,5515,5515
+29,activation,1,27 34 44,3,1139,1139
+29,deactivation,0,44,1,305,305
+29,deactivation,1,30,1,701,701
+29,deactivation,2,48,1,129,129
+29,deactivation,3,27,1,184,184
+29,deactivation,4,37,1,382,382
+29,deactivation,5,33,1,389,389
+29,deactivation,6,34,1,463,463
+29,deactivation,7,26,1,217,217
+29,deactivation,8,45,1,611,611
+29,deactivation,9,38,1,261,261
+29,deactivation,10,39,1,80,80
+29,deactivation,11,42,1,235,235
+29,deactivation,12,49,1,871,871
+29,deactivation,13,51,1,107,107
+29,deactivation,14,169,1,36,36
+29,deactivation,15,35,1,186,186
+29,deactivation,16,43,1,73,73
+29,deactivation,17,173,1,16,16
+29,deactivation,18,90,1,25,25
+29,deactivation,19,50,1,60,60
+29,deactivation,20,36,1,9,9
+29,deactivation,21,58,1,21,21
+29,deactivation,22,16 99,2,10,10
+29,deactivation,23,59,1,2,2
+29,deactivation,24,170,1,17,17
+29,deactivation,25,77,1,7,7
+29,deactivation,26,149,1,1,1
+29,deactivation,27,74,1,6,6
+29,deactivation,28,20,1,3,3
+29,deactivation,29,16 52,2,4,4
+29,deactivation,30,76,1,4,4
+29,deactivation,31,22,1,36,36
+29,deactivation,32,103,1,4,4
+29,deactivation,33,54,1,19,19
+29,deactivation,34,28,1,5,5
+29,deactivation,35,57,1,5,5
+29,deactivation,36,71,1,1,1
+29,deactivation,37,60,1,2,2
+29,deactivation,38,89,1,2,2
+29,deactivation,39,97,1,3,3
+29,deactivation,40,64,1,1,1
+29,deactivation,41,121,1,1,1
+29,deactivation,42,21,1,1,1
+29,deactivation,43,16 53,2,3,3
+29,deactivation,44,101,1,2,2
+29,deactivation,45,87,1,6,6
+29,deactivation,46,63,1,1,1
+29,deactivation,47,66,1,1,1
+29,deactivation,48,166,1,1,1
+29,deactivation,49,96,1,1,1
+29,deactivation,50,16,1,143,143
+30,activation,0,26 49,2,4957,4957
+30,activation,1,16 44 49,3,3220,3220
+30,activation,2,34 55,2,1621,1621
+30,activation,3,33 34 37 44,4,283,283
+30,activation,4,27 42 43 51,4,420,420
+30,deactivation,0,29,1,509,509
+30,deactivation,1,97,1,11,11
+30,deactivation,2,38,1,767,767
+30,deactivation,3,35,1,1899,1899
+30,deactivation,4,26,1,996,996
+30,deactivation,5,82,1,18,18
+30,deactivation,6,43,1,187,187
+30,deactivation,7,37,1,347,347
+30,deactivation,8,90,1,220,220
+30,deactivation,9,42,1,445,445
+30,deactivation,10,21,1,7,7
+30,deactivation,11,50,1,131,131
+30,deactivation,12,74,1,14,14
+30,deactivation,13,28,1,30,30
+30,deactivation,14,173,1,14,14
+30,deactivation,15,170,1,34,34
+30,deactivation,16,59,1,28,28
+30,deactivation,17,22,1,329,329
+30,deactivation,18,96,1,20,20
+30,deactivation,19,85,1,3,3
+30,deactivation,20,99,1,4,4
+30,deactivation,21,103,1,1,1
+30,deactivation,22,58,1,9,9
+30,deactivation,23,87,1,29,29
+30,deactivation,24,57,1,7,7
+30,deactivation,25,66,1,5,5
+30,deactivation,26,31,1,23,23
+30,deactivation,27,159,1,3,3
+30,deactivation,28,115,1,3,3
+30,deactivation,29,47,1,10,10
+30,deactivation,30,39 86,2,6,6
+30,deactivation,31,36,1,24,24
+30,deactivation,32,67,1,5,5
+30,deactivation,33,39 49,2,232,232
+30,deactivation,34,175,1,27,27
+30,deactivation,35,49 76,2,5,5
+30,deactivation,36,49 102,2,5,5
+30,deactivation,37,16 34,2,139,139
+30,deactivation,38,34 49,2,119,119
+30,deactivation,39,27 34,2,13,13
+30,deactivation,40,54,1,119,119
+30,deactivation,41,16 33,2,602,602
+30,deactivation,42,33 39,2,78,78
+30,deactivation,43,77,1,4,4
+30,deactivation,44,27 33,2,31,31
+30,deactivation,45,33 49,2,366,366
+30,deactivation,46,33 34,2,16,16
+30,deactivation,47,16 40,2,31,31
+30,deactivation,48,27 40,2,10,10
+30,deactivation,49,16 44,2,289,289
+30,deactivation,50,33 44,2,51,51
+30,deactivation,51,40 44,2,7,7
+30,deactivation,52,20,1,3,3
+30,deactivation,53,16 55,2,22,22
+30,deactivation,54,33 55,2,4,4
+30,deactivation,55,27 49 68,3,1,1
+30,deactivation,56,16 27 49,3,239,239
+30,deactivation,57,44 49 101,3,4,4
+30,deactivation,58,44 55,2,14,14
+30,deactivation,59,17,1,4,4
+30,deactivation,60,41 44 49,3,1,1
+30,deactivation,61,88,1,3,3
+30,deactivation,62,34 40,2,9,9
+30,deactivation,63,60,1,2,2
+30,deactivation,64,16 49 69,3,8,8
+30,deactivation,65,44 71,2,2,2
+30,deactivation,66,27 44,2,5,5
+30,deactivation,67,16 39,2,73,73
+30,deactivation,68,27 52 55,3,1,1
+30,deactivation,69,39 55,2,2,2
+30,deactivation,70,65,1,2,2
+30,deactivation,71,147,1,1,1
+30,deactivation,72,121,1,58,58
+30,deactivation,73,89,1,1,1
+30,deactivation,74,83,1,3,3
+30,deactivation,75,169,1,3,3
+30,deactivation,76,114,1,1,1
+30,deactivation,77,158,1,1,1
+30,deactivation,78,16 51,2,105,105
+30,deactivation,79,44 51,2,20,20
+30,deactivation,80,39 51,2,12,12
+30,deactivation,81,49 51,2,19,19
+30,deactivation,82,33 51,2,7,7
+30,deactivation,83,34 51,2,2,2
+30,deactivation,84,51,1,33,33
+30,deactivation,85,27 51,2,1,1
+30,deactivation,86,34 44,2,29,29
+30,deactivation,87,44 49,2,50,50
+30,deactivation,88,55,1,5,5
+30,deactivation,89,27 49,2,8,8
+30,deactivation,90,44,1,110,110
+30,deactivation,91,16 49,2,14,14
+30,deactivation,92,33,1,55,55
+30,deactivation,93,40,1,7,7
+30,deactivation,94,34,1,60,60
+30,deactivation,95,16 27,2,8,8
+30,deactivation,96,49,1,123,123
+30,deactivation,97,27,1,27,27
+30,deactivation,98,39,1,46,46
+30,deactivation,99,16,1,142,142
+31,activation,0,16 49,2,399,399
+31,activation,1,26 27 30 33 34 39 40 44 45 55 121,11,41,41
+31,deactivation,0,36,1,9,9
+31,deactivation,1,49,1,46,46
+31,deactivation,2,44,1,33,33
+31,deactivation,3,26,1,9,9
+31,deactivation,4,16,1,37,37
+31,deactivation,5,22,1,6,6
+31,deactivation,6,38,1,18,18
+31,deactivation,7,35,1,15,15
+31,deactivation,8,34,1,14,14
+31,deactivation,9,43,1,5,5
+31,deactivation,10,33,1,20,20
+31,deactivation,11,37,1,13,13
+31,deactivation,12,48,1,8,8
+31,deactivation,13,76,1,1,1
+31,deactivation,14,51,1,6,6
+31,deactivation,15,29,1,2,2
+31,deactivation,16,67,1,1,1
+31,deactivation,17,27,1,4,4
+31,deactivation,18,39,1,5,5
+31,deactivation,19,90,1,2,2
+31,deactivation,20,45,1,2,2
+31,deactivation,21,21,1,1,1
+31,deactivation,22,57,1,1,1
+31,deactivation,23,40,1,5,5
+31,deactivation,24,28,1,1,1
+31,deactivation,25,30,1,2,2
+31,deactivation,26,97,1,1,1
+32,activation,0,16 49,2,151,151
+32,deactivation,0,39,1,4,4
+32,deactivation,1,49,1,14,14
+32,deactivation,2,48,1,15,15
+32,deactivation,3,37,1,5,5
+32,deactivation,4,44,1,9,9
+32,deactivation,5,33,1,13,13
+32,deactivation,6,30,1,2,2
+32,deactivation,7,40 45,2,1,1
+32,deactivation,8,42,1,2,2
+32,deactivation,9,26,1,2,2
+32,deactivation,10,90,1,1,1
+32,deactivation,11,47,1,1,1
+32,deactivation,12,35,1,5,5
+32,deactivation,13,16,1,7,7
+32,deactivation,14,55,1,3,3
+32,deactivation,15,27,1,3,3
+32,deactivation,16,22,1,1,1
+32,deactivation,17,34,1,3,3
+32,deactivation,18,101,1,1,1
+32,deactivation,19,29,1,2,2
+32,deactivation,20,38,1,2,2
+33,activation,0,16 34 49,3,2110,2110
+33,activation,1,16 44 49,3,7592,7592
+33,activation,2,30 45 55,3,2698,2698
+33,activation,3,26 27 49,3,4215,4215
+33,activation,4,16 35 38 39,4,2842,2842
+33,activation,5,30 34 36 39 40 44 77 87 90 121,10,1,1
+33,deactivation,0,40,1,370,370
+33,deactivation,1,45,1,810,810
+33,deactivation,2,50,1,339,339
+33,deactivation,3,31,1,36,36
+33,deactivation,4,17,1,41,41
+33,deactivation,5,35,1,1302,1302
+33,deactivation,6,42,1,582,582
+33,deactivation,7,90,1,488,488
+33,deactivation,8,28,1,215,215
+33,deactivation,9,54,1,146,146
+33,deactivation,10,115,1,7,7
+33,deactivation,11,51,1,570,570
+33,deactivation,12,82,1,46,46
+33,deactivation,13,68,1,15,15
+33,deactivation,14,170,1,198,198
+33,deactivation,15,52,1,73,73
+33,deactivation,16,67,1,21,21
+33,deactivation,17,101,1,25,25
+33,deactivation,18,77,1,58,58
+33,deactivation,19,29,1,332,332
+33,deactivation,20,53,1,40,40
+33,deactivation,21,96,1,30,30
+33,deactivation,22,114,1,19,19
+33,deactivation,23,58,1,127,127
+33,deactivation,24,71,1,21,21
+33,deactivation,25,149,1,25,25
+33,deactivation,26,169,1,215,215
+33,deactivation,27,47,1,79,79
+33,deactivation,28,70,1,3,3
+33,deactivation,29,60,1,22,22
+33,deactivation,30,64,1,13,13
+33,deactivation,31,173,1,52,52
+33,deactivation,32,87,1,107,107
+33,deactivation,33,36,1,16,16
+33,deactivation,34,99,1,34,34
+33,deactivation,35,97,1,23,23
+33,deactivation,36,93,1,8,8
+33,deactivation,37,85,1,48,48
+33,deactivation,38,158,1,2,2
+33,deactivation,39,57,1,37,37
+33,deactivation,40,74,1,19,19
+33,deactivation,41,151,1,1,1
+33,deactivation,42,66,1,41,41
+33,deactivation,43,175,1,45,45
+33,deactivation,44,23,1,12,12
+33,deactivation,45,59,1,32,32
+33,deactivation,46,21,1,12,12
+33,deactivation,47,104,1,6,6
+33,deactivation,48,69,1,16,16
+33,deactivation,49,178,1,3,3
+33,deactivation,50,105,1,3,3
+33,deactivation,51,20,1,5,5
+33,deactivation,52,95,1,20,20
+33,deactivation,53,94,1,7,7
+33,deactivation,54,32,1,11,11
+33,deactivation,55,103,1,9,9
+33,deactivation,56,88,1,16,16
+33,deactivation,57,56,1,4,4
+33,deactivation,58,121,1,19,19
+33,deactivation,59,41,1,15,15
+33,deactivation,60,76,1,8,8
+33,deactivation,61,16 38,2,674,674
+33,deactivation,62,38 152,2,1,1
+33,deactivation,63,118,1,14,14
+33,deactivation,64,65,1,5,5
+33,deactivation,65,16 143,2,1,1
+33,deactivation,66,83,1,6,6
+33,deactivation,67,176,1,1,1
+33,deactivation,68,147,1,3,3
+33,deactivation,69,86,1,6,6
+33,deactivation,70,81,1,5,5
+33,deactivation,71,161,1,2,2
+33,deactivation,72,16 144,2,1,1
+33,deactivation,73,26 49,2,588,588
+33,deactivation,74,38 49,2,521,521
+33,deactivation,75,18 49,2,1,1
+33,deactivation,76,100,1,6,6
+33,deactivation,77,49 102,2,1,1
+33,deactivation,78,43,1,544,544
+33,deactivation,79,16 34,2,199,199
+33,deactivation,80,27 34,2,24,24
+33,deactivation,81,34 49,2,130,130
+33,deactivation,82,34 154,2,1,1
+33,deactivation,83,34 38,2,1,1
+33,deactivation,84,48,1,400,400
+33,deactivation,85,187,1,2,2
+33,deactivation,86,26 27,2,193,193
+33,deactivation,87,27 38,2,157,157
+33,deactivation,88,16 55,2,145,145
+33,deactivation,89,38 55,2,21,21
+33,deactivation,90,49 55,2,53,53
+33,deactivation,91,26 55,2,24,24
+33,deactivation,92,34 55,2,5,5
+33,deactivation,93,27 55,2,25,25
+33,deactivation,94,44 49,2,138,138
+33,deactivation,95,16 44,2,118,118
+33,deactivation,96,44 196,2,1,1
+33,deactivation,97,38 44,2,12,12
+33,deactivation,98,44 55,2,2,2
+33,deactivation,99,34 44,2,223,223
+33,deactivation,100,27 44,2,1,1
+33,deactivation,101,26 44,2,7,7
+33,deactivation,102,16 27,2,402,402
+33,deactivation,103,16 30,2,127,127
+33,deactivation,104,30 34,2,10,10
+33,deactivation,105,30 55,2,231,231
+33,deactivation,106,30 49,2,122,122
+33,deactivation,107,27 30,2,41,41
+33,deactivation,108,30 38,2,22,22
+33,deactivation,109,26 30,2,24,24
+33,deactivation,110,30 44,2,4,4
+33,deactivation,111,26 39,2,47,47
+33,deactivation,112,16 39,2,94,94
+33,deactivation,113,27 39,2,22,22
+33,deactivation,114,39 55,2,14,14
+33,deactivation,115,38 39,2,33,33
+33,deactivation,116,39 49,2,52,52
+33,deactivation,117,34 39,2,4,4
+33,deactivation,118,39 44,2,1,1
+33,deactivation,119,30 39,2,9,9
+33,deactivation,120,111,1,2,2
+33,deactivation,121,63,1,2,2
+33,deactivation,122,38 92,2,1,1
+33,deactivation,123,39,1,108,108
+33,deactivation,124,30,1,73,73
+33,deactivation,125,27 49,2,81,81
+33,deactivation,126,16 26,2,63,63
+33,deactivation,127,55,1,89,89
+33,deactivation,128,44,1,223,223
+33,deactivation,129,34,1,174,174
+33,deactivation,130,27,1,234,234
+33,deactivation,131,26,1,222,222
+33,deactivation,132,49,1,751,751
+33,deactivation,133,16 49,2,25,25
+33,deactivation,134,38,1,248,248
+33,deactivation,135,16,1,751,751
+34,activation,0,16 49,2,6925,6925
+34,activation,1,44 121,2,1773,1773
+34,activation,2,29 30 33 44 48 55,6,465,465
+34,deactivation,0,48,1,548,548
+34,deactivation,1,55,1,456,456
+34,deactivation,2,43,1,166,166
+34,deactivation,3,45,1,132,132
+34,deactivation,4,35,1,165,165
+34,deactivation,5,37,1,435,435
+34,deactivation,6,33,1,1011,1011
+34,deactivation,7,16,1,882,882
+34,deactivation,8,58,1,32,32
+34,deactivation,9,39,1,504,504
+34,deactivation,10,40,1,553,553
+34,deactivation,11,42,1,469,469
+34,deactivation,12,54,1,41,41
+34,deactivation,13,30,1,127,127
+34,deactivation,14,169,1,55,55
+34,deactivation,15,170,1,50,50
+34,deactivation,16,51,1,196,196
+34,deactivation,17,50,1,81,81
+34,deactivation,18,47,1,19,19
+34,deactivation,19,77,1,46,46
+34,deactivation,20,87,1,21,21
+34,deactivation,21,29,1,312,312
+34,deactivation,22,32,1,4,4
+34,deactivation,23,27,1,235,235
+34,deactivation,24,97,1,13,13
+34,deactivation,25,59,1,4,4
+34,deactivation,26,49 175,2,42,42
+34,deactivation,27,76,1,5,5
+34,deactivation,28,36,1,8,8
+34,deactivation,29,154,1,2,2
+34,deactivation,30,114,1,2,2
+34,deactivation,31,52,1,21,21
+34,deactivation,32,66,1,8,8
+34,deactivation,33,60,1,8,8
+34,deactivation,34,99,1,12,12
+34,deactivation,35,121,1,17,17
+34,deactivation,36,67,1,14,14
+34,deactivation,37,74,1,9,9
+34,deactivation,38,31,1,6,6
+34,deactivation,39,85,1,7,7
+34,deactivation,40,81,1,2,2
+34,deactivation,41,94,1,2,2
+34,deactivation,42,103,1,2,2
+34,deactivation,43,90,1,5,5
+34,deactivation,44,18,1,2,2
+34,deactivation,45,95,1,2,2
+34,deactivation,46,149,1,4,4
+34,deactivation,47,21,1,4,4
+34,deactivation,48,173,1,3,3
+34,deactivation,49,53,1,7,7
+34,deactivation,50,68,1,9,9
+34,deactivation,51,96,1,6,6
+34,deactivation,52,69,1,1,1
+34,deactivation,53,44 49,2,171,171
+34,deactivation,54,41,1,2,2
+34,deactivation,55,23,1,3,3
+34,deactivation,56,49 73,2,1,1
+34,deactivation,57,92,1,1,1
+34,deactivation,58,28,1,2,2
+34,deactivation,59,65,1,1,1
+34,deactivation,60,104,1,2,2
+34,deactivation,61,57,1,3,3
+34,deactivation,62,88,1,1,1
+34,deactivation,63,83,1,3,3
+34,deactivation,64,17,1,2,2
+34,deactivation,65,44,1,96,96
+34,deactivation,66,49,1,211,211
+35,activation,0,38 39,2,3759,3759
+35,activation,1,16 45 49,3,5735,5735
+35,activation,2,16 40 49,3,772,772
+35,activation,3,16 38 48 49,4,1744,1744
+35,activation,4,29 33 34,3,332,332
+35,deactivation,0,30,1,136,136
+35,deactivation,1,29,1,339,339
+35,deactivation,2,39,1,860,860
+35,deactivation,3,48,1,324,324
+35,deactivation,4,22,1,863,863
+35,deactivation,5,36,1,8,8
+35,deactivation,6,42,1,312,312
+35,deactivation,7,43,1,274,274
+35,deactivation,8,37,1,489,489
+35,deactivation,9,26,1,391,391
+35,deactivation,10,31,1,22,22
+35,deactivation,11,28,1,71,71
+35,deactivation,12,170,1,65,65
+35,deactivation,13,69,1,14,14
+35,deactivation,14,17,1,28,28
+35,deactivation,15,47,1,23,23
+35,deactivation,16,74,1,12,12
+35,deactivation,17,77,1,41,41
+35,deactivation,18,54,1,109,109
+35,deactivation,19,40,1,545,545
+35,deactivation,20,58,1,101,101
+35,deactivation,21,51,1,269,269
+35,deactivation,22,96,1,6,6
+35,deactivation,23,67,1,13,13
+35,deactivation,24,52,1,65,65
+35,deactivation,25,49 154,2,3,3
+35,deactivation,26,50,1,175,175
+35,deactivation,27,86,1,2,2
+35,deactivation,28,85,1,16,16
+35,deactivation,29,87,1,30,30
+35,deactivation,30,118,1,4,4
+35,deactivation,31,88,1,11,11
+35,deactivation,32,83,1,5,5
+35,deactivation,33,169,1,82,82
+35,deactivation,34,59,1,14,14
+35,deactivation,35,68,1,15,15
+35,deactivation,36,65,1,5,5
+35,deactivation,37,92,1,3,3
+35,deactivation,38,53,1,29,29
+35,deactivation,39,173,1,7,7
+35,deactivation,40,60,1,8,8
+35,deactivation,41,57,1,4,4
+35,deactivation,42,82,1,12,12
+35,deactivation,43,20,1,6,6
+35,deactivation,44,49 175,2,12,12
+35,deactivation,45,71,1,14,14
+35,deactivation,46,105,1,6,6
+35,deactivation,47,103,1,3,3
+35,deactivation,48,101,1,10,10
+35,deactivation,49,38 49,2,224,224
+35,deactivation,50,66,1,28,28
+35,deactivation,51,16 38,2,413,413
+35,deactivation,52,16 102,2,1,1
+35,deactivation,53,64,1,9,9
+35,deactivation,54,16 149,2,4,4
+35,deactivation,55,55,1,293,293
+35,deactivation,56,38 45,2,348,348
+35,deactivation,57,45 49,2,708,708
+35,deactivation,58,16 45,2,603,603
+35,deactivation,59,45 95,2,2,2
+35,deactivation,60,34 49,2,136,136
+35,deactivation,61,16 34,2,58,58
+35,deactivation,62,90,1,416,416
+35,deactivation,63,16 33,2,1096,1096
+35,deactivation,64,33 38,2,90,90
+35,deactivation,65,33 49,2,513,513
+35,deactivation,66,33 34,2,16,16
+35,deactivation,67,33 76,2,3,3
+35,deactivation,68,33 45,2,75,75
+35,deactivation,69,114,1,5,5
+35,deactivation,70,33 187,2,1,1
+35,deactivation,71,147,1,4,4
+35,deactivation,72,99,1,12,12
+35,deactivation,73,97,1,3,3
+35,deactivation,74,23,1,3,3
+35,deactivation,75,38 93,2,1,1
+35,deactivation,76,33,1,111,111
+35,deactivation,77,34,1,13,13
+35,deactivation,78,45,1,28,28
+35,deactivation,79,16,1,187,187
+35,deactivation,80,16 49,2,20,20
+35,deactivation,81,38,1,24,24
+35,deactivation,82,49,1,137,137
+36,activation,0,16 49,2,311,311
+36,activation,1,26 27 30 34 35 38 39 40 44 45 55 121,12,24,24
+36,deactivation,0,35,1,27,27
+36,deactivation,1,16,1,41,41
+36,deactivation,2,44,1,19,19
+36,deactivation,3,26,1,12,12
+36,deactivation,4,90,1,3,3
+36,deactivation,5,27,1,3,3
+36,deactivation,6,38,1,26,26
+36,deactivation,7,29,1,8,8
+36,deactivation,8,37,1,8,8
+36,deactivation,9,42,1,3,3
+36,deactivation,10,33,1,12,12
+36,deactivation,11,22,1,6,6
+36,deactivation,12,175,1,3,3
+36,deactivation,13,39,1,8,8
+36,deactivation,14,34,1,6,6
+36,deactivation,15,40,1,8,8
+36,deactivation,16,49 86 175,3,2,2
+36,deactivation,17,45,1,2,2
+36,deactivation,18,87,1,1,1
+36,deactivation,19,48,1,4,4
+36,deactivation,20,97,1,1,1
+36,deactivation,21,58,1,1,1
+36,deactivation,22,21 169,2,1,1
+36,deactivation,23,30 55,2,1,1
+36,deactivation,24,31,1,4,4
+36,deactivation,25,65,1,1,1
+36,deactivation,26,50,1,1,1
+36,deactivation,27,49,1,9,9
+36,deactivation,28,57,1,1,1
+37,activation,0,16 38,2,2663,2663
+37,activation,1,29 49,2,1731,1731
+37,activation,2,40 44 49,3,2052,2052
+37,activation,3,30 34,2,557,557
+37,deactivation,0,34,1,551,551
+37,deactivation,1,29,1,269,269
+37,deactivation,2,48,1,361,361
+37,deactivation,3,27,1,186,186
+37,deactivation,4,45,1,136,136
+37,deactivation,5,43,1,145,145
+37,deactivation,6,42,1,307,307
+37,deactivation,7,55,1,265,265
+37,deactivation,8,169,1,46,46
+37,deactivation,9,87,1,14,14
+37,deactivation,10,39,1,225,225
+37,deactivation,11,26,1,151,151
+37,deactivation,12,51,1,144,144
+37,deactivation,13,50,1,78,78
+37,deactivation,14,16,1,445,445
+37,deactivation,15,95,1,1,1
+37,deactivation,16,30,1,117,117
+37,deactivation,17,58,1,12,12
+37,deactivation,18,170,1,29,29
+37,deactivation,19,59,1,8,8
+37,deactivation,20,35,1,121,121
+37,deactivation,21,101,1,3,3
+37,deactivation,22,64,1,3,3
+37,deactivation,23,54,1,23,23
+37,deactivation,24,88,1,4,4
+37,deactivation,25,74,1,2,2
+37,deactivation,26,76,1,1,1
+37,deactivation,27,96,1,6,6
+37,deactivation,28,38 50,2,2,2
+37,deactivation,29,31,1,6,6
+37,deactivation,30,41,1,1,1
+37,deactivation,31,99,1,5,5
+37,deactivation,32,67,1,2,2
+37,deactivation,33,52,1,16,16
+37,deactivation,34,65,1,1,1
+37,deactivation,35,77,1,6,6
+37,deactivation,36,121,1,11,11
+37,deactivation,37,149,1,2,2
+37,deactivation,38,85,1,4,4
+37,deactivation,39,86,1,2,2
+37,deactivation,40,49 103,2,1,1
+37,deactivation,41,28,1,6,6
+37,deactivation,42,49 175,2,11,11
+37,deactivation,43,173,1,2,2
+37,deactivation,44,17,1,2,2
+37,deactivation,45,36,1,10,10
+37,deactivation,46,63,1,2,2
+37,deactivation,47,68,1,2,2
+37,deactivation,48,40 49,2,29,29
+37,deactivation,49,97,1,3,3
+37,deactivation,50,44 49,2,39,39
+37,deactivation,51,83,1,1,1
+37,deactivation,52,60,1,2,2
+37,deactivation,53,147,1,1,1
+37,deactivation,54,38 44,2,3,3
+37,deactivation,55,118,1,1,1
+37,deactivation,56,57,1,2,2
+37,deactivation,57,82,1,3,3
+37,deactivation,58,32,1,1,1
+37,deactivation,59,40 44 114,3,1,1
+37,deactivation,60,47,1,3,3
+37,deactivation,61,38 40,2,2,2
+37,deactivation,62,56,1,1,1
+37,deactivation,63,49 71,2,1,1
+37,deactivation,64,116,1,1,1
+37,deactivation,65,93,1,1,1
+37,deactivation,66,66,1,1,1
+37,deactivation,67,23,1,2,2
+37,deactivation,68,40,1,86,86
+37,deactivation,69,40 44,2,8,8
+37,deactivation,70,44,1,176,176
+37,deactivation,71,38,1,67,67
+37,deactivation,72,38 49,2,8,8
+37,deactivation,73,49,1,245,245
+38,activation,0,16 49,2,10835,10835
+38,activation,1,39 44,2,1301,1301
+38,activation,2,30 33 48 51 55,5,619,619
+38,deactivation,0,48,1,341,341
+38,deactivation,1,49,1,2042,2042
+38,deactivation,2,33,1,1615,1615
+38,deactivation,3,55,1,1312,1312
+38,deactivation,4,44,1,753,753
+38,deactivation,5,35,1,478,478
+38,deactivation,6,43,1,245,245
+38,deactivation,7,64,1,8,8
+38,deactivation,8,30,1,350,350
+38,deactivation,9,90,1,467,467
+38,deactivation,10,37,1,416,416
+38,deactivation,11,51,1,254,254
+38,deactivation,12,29,1,269,269
+38,deactivation,13,174,1,2,2
+38,deactivation,14,52,1,72,72
+38,deactivation,15,42,1,268,268
+38,deactivation,16,87,1,32,32
+38,deactivation,17,169,1,56,56
+38,deactivation,18,85,1,14,14
+38,deactivation,19,173,1,23,23
+38,deactivation,20,22,1,809,809
+38,deactivation,21,28,1,71,71
+38,deactivation,22,50,1,130,130
+38,deactivation,23,45,1,209,209
+38,deactivation,24,170,1,56,56
+38,deactivation,25,99,1,6,6
+38,deactivation,26,147,1,8,8
+38,deactivation,27,40,1,70,70
+38,deactivation,28,66,1,33,33
+38,deactivation,29,58,1,24,24
+38,deactivation,30,21,1,5,5
+38,deactivation,31,41,1,11,11
+38,deactivation,32,63,1,17,17
+38,deactivation,33,47,1,40,40
+38,deactivation,34,101,1,4,4
+38,deactivation,35,67,1,8,8
+38,deactivation,36,54,1,114,114
+38,deactivation,37,57,1,17,17
+38,deactivation,38,134,1,1,1
+38,deactivation,39,71,1,23,23
+38,deactivation,40,77,1,12,12
+38,deactivation,41,82,1,13,13
+38,deactivation,42,20,1,4,4
+38,deactivation,43,69,1,12,12
+38,deactivation,44,16 39,2,443,443
+38,deactivation,45,59,1,37,37
+38,deactivation,46,16 27,2,335,335
+38,deactivation,47,27 39,2,141,141
+38,deactivation,48,27 149,2,1,1
+38,deactivation,49,36,1,5,5
+38,deactivation,50,16 88,2,2,2
+38,deactivation,51,16 32,2,2,2
+38,deactivation,52,74,1,8,8
+38,deactivation,53,115,1,2,2
+38,deactivation,54,17,1,9,9
+38,deactivation,55,68,1,3,3
+38,deactivation,56,100,1,2,2
+38,deactivation,57,16 81,2,3,3
+38,deactivation,58,76,1,3,3
+38,deactivation,59,31,1,1,1
+38,deactivation,60,53,1,3,3
+38,deactivation,61,27,1,36,36
+38,deactivation,62,39,1,65,65
+38,deactivation,63,16,1,180,180
+39,activation,0,27 49,2,5537,5537
+39,activation,1,30 55,2,2192,2192
+39,activation,2,16 34 44 121,4,856,856
+39,deactivation,0,49,1,1031,1031
+39,deactivation,1,26,1,375,375
+39,deactivation,2,50,1,104,104
+39,deactivation,3,37,1,435,435
+39,deactivation,4,36,1,11,11
+39,deactivation,5,40,1,264,264
+39,deactivation,6,33,1,1772,1772
+39,deactivation,7,43,1,226,226
+39,deactivation,8,38,1,442,442
+39,deactivation,9,16,1,986,986
+39,deactivation,10,44,1,58,58
+39,deactivation,11,85,1,8,8
+39,deactivation,12,77,1,34,34
+39,deactivation,13,48,1,96,96
+39,deactivation,14,71,1,6,6
+39,deactivation,15,51,1,237,237
+39,deactivation,16,35,1,316,316
+39,deactivation,17,45,1,147,147
+39,deactivation,18,67,1,9,9
+39,deactivation,19,68,1,4,4
+39,deactivation,20,29,1,147,147
+39,deactivation,21,54,1,59,59
+39,deactivation,22,42,1,195,195
+39,deactivation,23,58,1,53,53
+39,deactivation,24,34,1,20,20
+39,deactivation,25,55,1,147,147
+39,deactivation,26,170,1,28,28
+39,deactivation,27,99,1,8,8
+39,deactivation,28,22,1,44,44
+39,deactivation,29,87,1,21,21
+39,deactivation,30,82,1,10,10
+39,deactivation,31,114,1,4,4
+39,deactivation,32,74,1,6,6
+39,deactivation,33,66,1,3,3
+39,deactivation,34,47,1,17,17
+39,deactivation,35,86,1,1,1
+39,deactivation,36,111,1,4,4
+39,deactivation,37,52,1,33,33
+39,deactivation,38,93,1,4,4
+39,deactivation,39,59,1,6,6
+39,deactivation,40,30 88,2,5,5
+39,deactivation,41,20,1,1,1
+39,deactivation,42,83,1,5,5
+39,deactivation,43,101,1,7,7
+39,deactivation,44,169,1,13,13
+39,deactivation,45,17,1,7,7
+39,deactivation,46,27 118,2,6,6
+39,deactivation,47,31,1,5,5
+39,deactivation,48,65,1,2,2
+39,deactivation,49,27 53,2,1,1
+39,deactivation,50,30,1,13,13
+39,deactivation,51,27,1,55,55
+40,activation,0,16 49,2,7127,7127
+40,activation,1,26 27,2,3178,3178
+40,activation,2,30 33 34 37 44,5,1411,1411
+40,deactivation,0,49,1,1472,1472
+40,deactivation,1,48,1,803,803
+40,deactivation,2,38,1,2269,2269
+40,deactivation,3,34,1,577,577
+40,deactivation,4,33,1,821,821
+40,deactivation,5,28,1,27,27
+40,deactivation,6,44,1,558,558
+40,deactivation,7,26,1,163,163
+40,deactivation,8,170,1,64,64
+40,deactivation,9,169,1,56,56
+40,deactivation,10,42,1,428,428
+40,deactivation,11,35,1,673,673
+40,deactivation,12,50,1,141,141
+40,deactivation,13,22,1,326,326
+40,deactivation,14,173,1,41,41
+40,deactivation,15,90,1,147,147
+40,deactivation,16,45,1,53,53
+40,deactivation,17,99,1,14,14
+40,deactivation,18,96,1,7,7
+40,deactivation,19,27,1,598,598
+40,deactivation,20,43,1,149,149
+40,deactivation,21,51,1,186,186
+40,deactivation,22,41,1,3,3
+40,deactivation,23,95,1,2,2
+40,deactivation,24,30,1,19,19
+40,deactivation,25,58,1,53,53
+40,deactivation,26,59,1,5,5
+40,deactivation,27,77,1,23,23
+40,deactivation,28,67,1,16,16
+40,deactivation,29,68,1,5,5
+40,deactivation,30,60,1,1,1
+40,deactivation,31,147,1,1,1
+40,deactivation,32,57,1,6,6
+40,deactivation,33,97,1,8,8
+40,deactivation,34,16 104,2,14,14
+40,deactivation,35,74,1,3,3
+40,deactivation,36,31,1,8,8
+40,deactivation,37,87,1,11,11
+40,deactivation,38,36,1,13,13
+40,deactivation,39,37,1,326,326
+40,deactivation,40,121,1,24,24
+40,deactivation,41,86,1,4,4
+40,deactivation,42,88,1,4,4
+40,deactivation,43,175,1,9,9
+40,deactivation,44,101,1,2,2
+40,deactivation,45,66,1,5,5
+40,deactivation,46,16 39,2,267,267
+40,deactivation,47,114,1,1,1
+40,deactivation,48,54,1,3,3
+40,deactivation,49,16 92,2,3,3
+40,deactivation,50,32,1,1,1
+40,deactivation,51,69,1,2,2
+40,deactivation,52,105,1,1,1
+40,deactivation,53,118,1,1,1
+40,deactivation,54,17,1,1,1
+40,deactivation,55,39,1,67,67
+40,deactivation,56,16,1,158,158
+41,activation,0,27 38,2,118,118
+41,activation,1,29 34,2,25,25
+41,deactivation,0,170,1,1,1
+41,deactivation,1,27,1,5,5
+41,deactivation,2,34,1,8,8
+41,deactivation,3,51,1,5,5
+41,deactivation,4,26,1,22,22
+41,deactivation,5,45 55,2,5,5
+41,deactivation,6,35,1,5,5
+41,deactivation,7,48,1,2,2
+41,deactivation,8,33 90,2,1,1
+41,deactivation,9,22,1,3,3
+41,deactivation,10,54,1,1,1
+41,deactivation,11,30,1,3,3
+41,deactivation,12,43,1,2,2
+41,deactivation,13,39,1,4,4
+41,deactivation,14,50,1,3,3
+41,deactivation,15,47,1,2,2
+41,deactivation,16,44,1,2,2
+41,deactivation,17,42,1,1,1
+41,deactivation,18,33,1,5,5
+41,deactivation,19,45,1,3,3
+41,deactivation,20,29,1,1,1
+42,activation,0,16 49,2,5102,5102
+42,activation,1,27 38 39,3,1523,1523
+42,activation,2,30 34 43 44 51,5,638,638
+42,deactivation,0,51,1,237,237
+42,deactivation,1,48,1,369,369
+42,deactivation,2,30,1,220,220
+42,deactivation,3,44,1,535,535
+42,deactivation,4,35,1,149,149
+42,deactivation,5,33,1,572,572
+42,deactivation,6,22,1,50,50
+42,deactivation,7,29,1,205,205
+42,deactivation,8,34,1,304,304
+42,deactivation,9,43,1,135,135
+42,deactivation,10,26,1,290,290
+42,deactivation,11,55,1,447,447
+42,deactivation,12,37,1,270,270
+42,deactivation,13,40 45,2,281,281
+42,deactivation,14,40 49,2,103,103
+42,deactivation,15,36,1,5,5
+42,deactivation,16,173,1,23,23
+42,deactivation,17,16 45,2,64,64
+42,deactivation,18,175,1,26,26
+42,deactivation,19,27 40,2,55,55
+42,deactivation,20,45 49,2,74,74
+42,deactivation,21,38,1,182,182
+42,deactivation,22,90,1,28,28
+42,deactivation,23,16 27,2,69,69
+42,deactivation,24,27 49,2,42,42
+42,deactivation,25,28,1,15,15
+42,deactivation,26,96,1,8,8
+42,deactivation,27,41,1,5,5
+42,deactivation,28,69,1,2,2
+42,deactivation,29,16 40,2,41,41
+42,deactivation,30,57,1,6,6
+42,deactivation,31,59,1,7,7
+42,deactivation,32,169,1,3,3
+42,deactivation,33,63,1,1,1
+42,deactivation,34,67,1,4,4
+42,deactivation,35,71,1,2,2
+42,deactivation,36,68,1,5,5
+42,deactivation,37,27 39,2,30,30
+42,deactivation,38,16 39,2,28,28
+42,deactivation,39,39 118,2,2,2
+42,deactivation,40,39 49,2,21,21
+42,deactivation,41,39 60,2,2,2
+42,deactivation,42,39 40,2,10,10
+42,deactivation,43,170,1,5,5
+42,deactivation,44,85,1,1,1
+42,deactivation,45,82,1,2,2
+42,deactivation,46,16 20,2,1,1
+42,deactivation,47,21,1,2,2
+42,deactivation,48,40 97,2,2,2
+42,deactivation,49,121,1,1,1
+42,deactivation,50,76,1,2,2
+42,deactivation,51,39 74,2,1,1
+42,deactivation,52,39,1,101,101
+42,deactivation,53,45,1,53,53
+42,deactivation,54,16,1,209,209
+42,deactivation,55,49,1,195,195
+42,deactivation,56,27,1,53,53
+42,deactivation,57,40,1,96,96
+43,activation,0,27 49,2,3092,3092
+43,activation,1,16 34,2,1920,1920
+43,activation,2,44 48,2,231,231
+43,deactivation,0,48,1,93,93
+43,deactivation,1,42,1,208,208
+43,deactivation,2,37,1,244,244
+43,deactivation,3,40,1,287,287
+43,deactivation,4,26,1,326,326
+43,deactivation,5,27,1,261,261
+43,deactivation,6,55,1,239,239
+43,deactivation,7,33,1,614,614
+43,deactivation,8,29,1,73,73
+43,deactivation,9,35,1,198,198
+43,deactivation,10,39,1,165,165
+43,deactivation,11,44,1,163,163
+43,deactivation,12,50,1,96,96
+43,deactivation,13,45,1,41,41
+43,deactivation,14,38,1,146,146
+43,deactivation,15,52,1,15,15
+43,deactivation,16,173,1,5,5
+43,deactivation,17,30,1,70,70
+43,deactivation,18,101,1,4,4
+43,deactivation,19,22,1,60,60
+43,deactivation,20,34,1,92,92
+43,deactivation,21,169,1,12,12
+43,deactivation,22,90,1,32,32
+43,deactivation,23,87,1,9,9
+43,deactivation,24,28,1,16,16
+43,deactivation,25,57,1,6,6
+43,deactivation,26,17,1,3,3
+43,deactivation,27,54,1,13,13
+43,deactivation,28,20,1,1,1
+43,deactivation,29,158,1,1,1
+43,deactivation,30,121,1,4,4
+43,deactivation,31,63,1,1,1
+43,deactivation,32,58,1,6,6
+43,deactivation,33,147,1,2,2
+43,deactivation,34,170,1,7,7
+43,deactivation,35,31,1,3,3
+43,deactivation,36,86,1,1,1
+43,deactivation,37,16 65,2,1,1
+43,deactivation,38,175,1,8,8
+43,deactivation,39,16 49,2,3,3
+43,deactivation,40,77,1,1,1
+43,deactivation,41,16,1,143,143
+43,deactivation,42,49,1,215,215
+44,activation,0,16 45 49,3,5093,5093
+44,activation,1,29 87,2,140,140
+44,activation,2,16 33 49,3,2177,2177
+44,activation,3,16 48 49,3,1251,1251
+44,activation,4,34 55,2,1240,1240
+44,activation,5,30 33 37 39,4,550,550
+44,deactivation,0,30,1,527,527
+44,deactivation,1,26,1,902,902
+44,deactivation,2,43,1,218,218
+44,deactivation,3,37,1,737,737
+44,deactivation,4,58,1,43,43
+44,deactivation,5,31,1,27,27
+44,deactivation,6,42,1,468,468
+44,deactivation,7,55,1,359,359
+44,deactivation,8,50,1,138,138
+44,deactivation,9,40,1,411,411
+44,deactivation,10,36,1,21,21
+44,deactivation,11,54,1,78,78
+44,deactivation,12,169,1,63,63
+44,deactivation,13,51,1,247,247
+44,deactivation,14,87,1,37,37
+44,deactivation,15,73,1,6,6
+44,deactivation,16,71,1,8,8
+44,deactivation,17,170,1,69,69
+44,deactivation,18,173,1,17,17
+44,deactivation,19,77,1,71,71
+44,deactivation,20,121,1,65,65
+44,deactivation,21,74,1,6,6
+44,deactivation,22,76,1,5,5
+44,deactivation,23,175,1,23,23
+44,deactivation,24,82,1,12,12
+44,deactivation,25,52,1,38,38
+44,deactivation,26,88,1,9,9
+44,deactivation,27,21 49,2,8,8
+44,deactivation,28,68,1,13,13
+44,deactivation,29,94,1,3,3
+44,deactivation,30,103,1,1,1
+44,deactivation,31,99,1,9,9
+44,deactivation,32,47,1,23,23
+44,deactivation,33,18,1,1,1
+44,deactivation,34,97,1,16,16
+44,deactivation,35,104,1,5,5
+44,deactivation,36,17,1,7,7
+44,deactivation,37,56,1,4,4
+44,deactivation,38,149,1,4,4
+44,deactivation,39,64,1,4,4
+44,deactivation,40,60,1,7,7
+44,deactivation,41,20,1,3,3
+44,deactivation,42,59,1,16,16
+44,deactivation,43,90,1,4,4
+44,deactivation,44,96,1,11,11
+44,deactivation,45,66,1,3,3
+44,deactivation,46,28,1,6,6
+44,deactivation,47,67,1,16,16
+44,deactivation,48,53,1,12,12
+44,deactivation,49,45 52,2,4,4
+44,deactivation,50,16 45,2,355,355
+44,deactivation,51,45 49,2,97,97
+44,deactivation,52,29 49,2,171,171
+44,deactivation,53,16 29,2,125,125
+44,deactivation,54,29 45,2,7,7
+44,deactivation,55,16 49 114,3,3,3
+44,deactivation,56,33 38,2,62,62
+44,deactivation,57,33 45,2,88,88
+44,deactivation,58,16 33,2,190,190
+44,deactivation,59,29 33,2,21,21
+44,deactivation,60,33 95,2,1,1
+44,deactivation,61,65,1,6,6
+44,deactivation,62,38 49,2,219,219
+44,deactivation,63,38 93,2,1,1
+44,deactivation,64,16 38,2,81,81
+44,deactivation,65,38 118,2,1,1
+44,deactivation,66,38 45,2,26,26
+44,deactivation,67,17 48,2,3,3
+44,deactivation,68,29 48,2,257,257
+44,deactivation,69,48 49,2,137,137
+44,deactivation,70,38 48,2,21,21
+44,deactivation,71,63,1,2,2
+44,deactivation,72,48 159,2,1,1
+44,deactivation,73,16 48,2,94,94
+44,deactivation,74,33 48,2,18,18
+44,deactivation,75,57,1,4,4
+44,deactivation,76,32,1,3,3
+44,deactivation,77,85,1,14,14
+44,deactivation,78,81,1,4,4
+44,deactivation,79,29 38,2,5,5
+44,deactivation,80,69,1,2,2
+44,deactivation,81,48 178,2,1,1
+44,deactivation,82,161,1,1,1
+44,deactivation,83,29 166,2,1,1
+44,deactivation,84,70,1,3,3
+44,deactivation,85,33 49 158,3,1,1
+44,deactivation,86,34 49,2,126,126
+44,deactivation,87,29 34,2,40,40
+44,deactivation,88,33 34,2,39,39
+44,deactivation,89,16 34,2,53,53
+44,deactivation,90,34 45,2,15,15
+44,deactivation,91,34 48,2,23,23
+44,deactivation,92,34 38,2,1,1
+44,deactivation,93,33 39,2,87,87
+44,deactivation,94,39 45,2,19,19
+44,deactivation,95,39 49,2,4,4
+44,deactivation,96,39 86,2,1,1
+44,deactivation,97,29 39,2,10,10
+44,deactivation,98,39 48,2,15,15
+44,deactivation,99,38 39,2,2,2
+44,deactivation,100,39 111,2,1,1
+44,deactivation,101,39 83,2,3,3
+44,deactivation,102,147,1,1,1
+44,deactivation,103,92,1,1,1
+44,deactivation,104,39,1,229,229
+44,deactivation,105,34,1,96,96
+44,deactivation,106,48,1,92,92
+44,deactivation,107,33,1,263,263
+44,deactivation,108,33 49,2,28,28
+44,deactivation,109,38,1,105,105
+44,deactivation,110,45,1,63,63
+44,deactivation,111,29,1,95,95
+44,deactivation,112,16,1,210,210
+44,deactivation,113,16 49,2,2,2
+44,deactivation,114,49,1,209,209
+45,activation,0,26 49,2,2344,2344
+45,activation,1,16 40,2,7343,7343
+45,activation,2,34 44,2,1168,1168
+45,activation,3,16 29 33 34 35 38 42 49 51,9,6,6
+45,deactivation,0,29,1,633,633
+45,deactivation,1,22,1,447,447
+45,deactivation,2,39,1,306,306
+45,deactivation,3,43,1,181,181
+45,deactivation,4,87,1,16,16
+45,deactivation,5,37,1,288,288
+45,deactivation,6,51,1,182,182
+45,deactivation,7,40,1,61,61
+45,deactivation,8,50,1,154,154
+45,deactivation,9,169,1,36,36
+45,deactivation,10,26,1,638,638
+45,deactivation,11,88,1,7,7
+45,deactivation,12,173,1,22,22
+45,deactivation,13,90,1,149,149
+45,deactivation,14,99,1,19,19
+45,deactivation,15,42,1,392,392
+45,deactivation,16,58,1,96,96
+45,deactivation,17,55,1,28,28
+45,deactivation,18,121,1,8,8
+45,deactivation,19,53,1,8,8
+45,deactivation,20,38,1,956,956
+45,deactivation,21,149,1,4,4
+45,deactivation,22,175,1,27,27
+45,deactivation,23,49 86,2,2,2
+45,deactivation,24,16 27,2,1379,1379
+45,deactivation,25,27 74,2,2,2
+45,deactivation,26,77,1,39,39
+45,deactivation,27,27 49,2,925,925
+45,deactivation,28,31,1,14,14
+45,deactivation,29,16 35,2,125,125
+45,deactivation,30,28,1,27,27
+45,deactivation,31,35 49,2,157,157
+45,deactivation,32,170,1,48,48
+45,deactivation,33,52,1,21,21
+45,deactivation,34,68,1,8,8
+45,deactivation,35,60,1,7,7
+45,deactivation,36,82,1,2,2
+45,deactivation,37,67,1,9,9
+45,deactivation,38,92,1,4,4
+45,deactivation,39,57,1,5,5
+45,deactivation,40,97,1,10,10
+45,deactivation,41,64,1,13,13
+45,deactivation,42,20,1,5,5
+45,deactivation,43,96,1,4,4
+45,deactivation,44,105,1,1,1
+45,deactivation,45,76,1,3,3
+45,deactivation,46,47,1,7,7
+45,deactivation,47,32,1,7,7
+45,deactivation,48,70,1,5,5
+45,deactivation,49,16 21,2,1,1
+45,deactivation,50,112,1,1,1
+45,deactivation,51,71,1,5,5
+45,deactivation,52,111,1,1,1
+45,deactivation,53,63,1,1,1
+45,deactivation,54,36,1,4,4
+45,deactivation,55,93,1,4,4
+45,deactivation,56,27 103,2,4,4
+45,deactivation,57,27 118,2,3,3
+45,deactivation,58,33,1,854,854
+45,deactivation,59,16 34,2,217,217
+45,deactivation,60,34 49,2,94,94
+45,deactivation,61,27 34,2,6,6
+45,deactivation,62,66,1,2,2
+45,deactivation,63,17,1,5,5
+45,deactivation,64,16 114,2,1,1
+45,deactivation,65,152,1,1,1
+45,deactivation,66,35 54,2,2,2
+45,deactivation,67,16 69,2,1,1
+45,deactivation,68,16 49 85,3,17,17
+45,deactivation,69,101,1,3,3
+45,deactivation,70,23,1,3,3
+45,deactivation,71,44,1,616,616
+45,deactivation,72,34,1,68,68
+45,deactivation,73,35,1,34,34
+45,deactivation,74,27,1,74,74
+45,deactivation,75,49,1,137,137
+45,deactivation,76,16 49,2,14,14
+45,deactivation,77,16,1,153,153
+47,activation,0,16 49,2,646,646
+47,activation,1,26 27 28 30 33 34 35 37 38 39 44 45 55 121,14,21,21
+47,deactivation,0,30,1,10,10
+47,deactivation,1,34,1,23,23
+47,deactivation,2,66,1,33,33
+47,deactivation,3,49,1,59,59
+47,deactivation,4,26,1,64,64
+47,deactivation,5,35,1,55,55
+47,deactivation,6,51,1,1,1
+47,deactivation,7,22,1,22,22
+47,deactivation,8,38,1,14,14
+47,deactivation,9,27,1,22,22
+47,deactivation,10,28,1,2,2
+47,deactivation,11,48,1,12,12
+47,deactivation,12,33,1,42,42
+47,deactivation,13,55,1,3,3
+47,deactivation,14,32,1,1,1
+47,deactivation,15,39,1,24,24
+47,deactivation,16,44,1,5,5
+47,deactivation,17,173,1,3,3
+47,deactivation,18,59,1,1,1
+47,deactivation,19,37,1,6,6
+47,deactivation,20,43,1,2,2
+47,deactivation,21,40 45,2,2,2
+47,deactivation,22,29,1,4,4
+47,deactivation,23,170,1,3,3
+47,deactivation,24,69,1,4,4
+47,deactivation,25,90,1,1,1
+47,deactivation,26,41,1,1,1
+47,deactivation,27,81,1,1,1
+47,deactivation,28,60,1,1,1
+47,deactivation,29,16,1,24,24
+48,activation,0,40 49,2,4919,4919
+48,activation,1,35 38,2,1054,1054
+48,activation,2,33 34 44,3,860,860
+48,activation,3,16 34 38 49 55,5,535,535
+48,activation,4,29 42 43 44 49,5,439,439
+48,deactivation,0,43,1,138,138
+48,deactivation,1,40,1,1035,1035
+48,deactivation,2,37,1,504,504
+48,deactivation,3,51,1,137,137
+48,deactivation,4,170,1,56,56
+48,deactivation,5,68,1,7,7
+48,deactivation,6,54,1,50,50
+48,deactivation,7,58,1,26,26
+48,deactivation,8,87,1,43,43
+48,deactivation,9,66,1,5,5
+48,deactivation,10,149,1,10,10
+48,deactivation,11,96,1,12,12
+48,deactivation,12,63,1,4,4
+48,deactivation,13,97,1,5,5
+48,deactivation,14,82,1,22,22
+48,deactivation,15,169,1,88,88
+48,deactivation,16,52,1,71,71
+48,deactivation,17,22,1,73,73
+48,deactivation,18,39,1,58,58
+48,deactivation,19,47,1,20,20
+48,deactivation,20,17,1,2,2
+48,deactivation,21,80,1,1,1
+48,deactivation,22,95,1,14,14
+48,deactivation,23,31,1,13,13
+48,deactivation,24,26,1,350,350
+48,deactivation,25,85,1,7,7
+48,deactivation,26,111,1,3,3
+48,deactivation,27,57,1,7,7
+48,deactivation,28,76,1,7,7
+48,deactivation,29,175,1,16,16
+48,deactivation,30,28,1,4,4
+48,deactivation,31,77,1,16,16
+48,deactivation,32,86,1,1,1
+48,deactivation,33,36,1,9,9
+48,deactivation,34,67,1,8,8
+48,deactivation,35,21,1,3,3
+48,deactivation,36,74,1,7,7
+48,deactivation,37,173,1,39,39
+48,deactivation,38,16 53,2,3,3
+48,deactivation,39,71,1,5,5
+48,deactivation,40,27 49,2,72,72
+48,deactivation,41,147,1,5,5
+48,deactivation,42,16 27,2,118,118
+48,deactivation,43,94,1,4,4
+48,deactivation,44,27 33,2,43,43
+48,deactivation,45,33 49,2,205,205
+48,deactivation,46,33 73,2,1,1
+48,deactivation,47,33 44,2,61,61
+48,deactivation,48,27 55,2,35,35
+48,deactivation,49,16 55,2,175,175
+48,deactivation,50,33 55,2,48,48
+48,deactivation,51,44 55,2,105,105
+48,deactivation,52,49 55,2,242,242
+48,deactivation,53,55 60,2,1,1
+48,deactivation,54,59,1,6,6
+48,deactivation,55,55 70,2,1,1
+48,deactivation,56,29 33,2,7,7
+48,deactivation,57,16 29,2,80,80
+48,deactivation,58,27 29,2,11,11
+48,deactivation,59,114,1,3,3
+48,deactivation,60,16 44 49,3,122,122
+48,deactivation,61,35,1,250,250
+48,deactivation,62,38 49,2,91,91
+48,deactivation,63,16 38,2,55,55
+48,deactivation,64,32 38,2,1,1
+48,deactivation,65,27 38,2,10,10
+48,deactivation,66,29 38,2,7,7
+48,deactivation,67,38 44,2,20,20
+48,deactivation,68,38 55,2,72,72
+48,deactivation,69,50,1,127,127
+48,deactivation,70,69,1,3,3
+48,deactivation,71,65,1,1,1
+48,deactivation,72,100,1,2,2
+48,deactivation,73,27 34,2,4,4
+48,deactivation,74,34 49,2,157,157
+48,deactivation,75,34 121,2,15,15
+48,deactivation,76,34 38,2,2,2
+48,deactivation,77,90,1,18,18
+48,deactivation,78,18 34,2,1,1
+48,deactivation,79,34 55,2,34,34
+48,deactivation,80,99,1,2,2
+48,deactivation,81,29 34,2,64,64
+48,deactivation,82,16 34 44,3,52,52
+48,deactivation,83,16 33 34,3,11,11
+48,deactivation,84,88,1,3,3
+48,deactivation,85,42,1,423,423
+48,deactivation,86,23,1,2,2
+48,deactivation,87,29 44,2,15,15
+48,deactivation,88,29 44 49,3,7,7
+48,deactivation,89,16 34,2,27,27
+48,deactivation,90,34 44,2,31,31
+48,deactivation,91,34,1,114,114
+48,deactivation,92,33 34,2,2,2
+48,deactivation,93,38,1,54,54
+48,deactivation,94,33 38,2,2,2
+48,deactivation,95,44 49,2,31,31
+48,deactivation,96,16 33,2,21,21
+48,deactivation,97,29,1,67,67
+48,deactivation,98,29 49,2,11,11
+48,deactivation,99,55,1,185,185
+48,deactivation,100,33,1,67,67
+48,deactivation,101,27,1,28,28
+48,deactivation,102,16 44,2,25,25
+48,deactivation,103,44,1,143,143
+48,deactivation,104,16,1,143,143
+48,deactivation,105,16 49,2,5,5
+48,deactivation,106,49,1,188,188
+49,activation,0,40 55,2,5350,5350
+49,activation,1,48 55,2,2429,2429
+49,activation,2,26 38,2,9352,9352
+49,activation,3,29 40,2,693,693
+49,activation,4,30 34,2,808,808
+49,activation,5,33 37 44 48,4,1406,1406
+49,activation,6,42 44,2,592,592
+49,deactivation,0,51,1,431,431
+49,deactivation,1,82,1,30,30
+49,deactivation,2,55,1,1198,1198
+49,deactivation,3,111,1,2,2
+49,deactivation,4,42,1,688,688
+49,deactivation,5,50,1,316,316
+49,deactivation,6,93,1,8,8
+49,deactivation,7,58,1,112,112
+49,deactivation,8,22,1,812,812
+49,deactivation,9,90,1,214,214
+49,deactivation,10,39,1,589,589
+49,deactivation,11,88,1,20,20
+49,deactivation,12,30,1,623,623
+49,deactivation,13,27 40,2,322,322
+49,deactivation,14,95,1,13,13
+49,deactivation,15,33 38,2,439,439
+49,deactivation,16,27 33,2,296,296
+49,deactivation,17,87,1,80,80
+49,deactivation,18,59,1,39,39
+49,deactivation,19,74,1,22,22
+49,deactivation,20,99,1,42,42
+49,deactivation,21,52,1,76,76
+49,deactivation,22,77,1,43,43
+49,deactivation,23,53,1,36,36
+49,deactivation,24,169,1,185,185
+49,deactivation,25,105,1,6,6
+49,deactivation,26,69,1,11,11
+49,deactivation,27,70,1,7,7
+49,deactivation,28,21,1,16,16
+49,deactivation,29,103,1,9,9
+49,deactivation,30,47,1,49,49
+49,deactivation,31,33 34,2,133,133
+49,deactivation,32,38 40,2,113,113
+49,deactivation,33,170,1,169,169
+49,deactivation,34,71,1,19,19
+49,deactivation,35,68,1,12,12
+49,deactivation,36,31,1,36,36
+49,deactivation,37,36,1,40,40
+49,deactivation,38,81,1,4,4
+49,deactivation,39,66,1,28,28
+49,deactivation,40,28,1,93,93
+49,deactivation,41,115,1,8,8
+49,deactivation,42,85,1,24,24
+49,deactivation,43,20,1,11,11
+49,deactivation,44,73,1,5,5
+49,deactivation,45,67,1,26,26
+49,deactivation,46,32,1,9,9
+49,deactivation,47,27 34,2,19,19
+49,deactivation,48,116,1,1,1
+49,deactivation,49,56,1,4,4
+49,deactivation,50,134,1,2,2
+49,deactivation,51,112,1,3,3
+49,deactivation,52,23,1,6,6
+49,deactivation,53,114,1,14,14
+49,deactivation,54,76,1,11,11
+49,deactivation,55,149,1,10,10
+49,deactivation,56,34 40,2,99,99
+49,deactivation,57,100,1,8,8
+49,deactivation,58,195,1,1,1
+49,deactivation,59,104,1,8,8
+49,deactivation,60,64,1,5,5
+49,deactivation,61,65,1,6,6
+49,deactivation,62,143,1,1,1
+49,deactivation,63,83,1,7,7
+49,deactivation,64,173,1,6,6
+49,deactivation,65,161,1,3,3
+49,deactivation,66,33 191,2,1,1
+49,deactivation,67,102,1,2,2
+49,deactivation,68,147,1,8,8
+49,deactivation,69,38 48,2,73,73
+49,deactivation,70,94,1,4,4
+49,deactivation,71,38 89,2,1,1
+49,deactivation,72,40 44,2,56,56
+49,deactivation,73,34 44,2,274,274
+49,deactivation,74,38 44,2,46,46
+49,deactivation,75,27 48,2,44,44
+49,deactivation,76,40 45,2,406,406
+49,deactivation,77,33 45,2,76,76
+49,deactivation,78,38 45,2,53,53
+49,deactivation,79,34 45,2,21,21
+49,deactivation,80,27 45,2,13,13
+49,deactivation,81,29 33,2,44,44
+49,deactivation,82,27 29,2,68,68
+49,deactivation,83,29 45,2,10,10
+49,deactivation,84,29 34,2,105,105
+49,deactivation,85,29 38,2,23,23
+49,deactivation,86,29 35,2,61,61
+49,deactivation,87,29 44,2,66,66
+49,deactivation,88,33 35,2,255,255
+49,deactivation,89,35 45,2,67,67
+49,deactivation,90,35 38,2,239,239
+49,deactivation,91,35 40,2,99,99
+49,deactivation,92,35 48,2,36,36
+49,deactivation,93,86,1,3,3
+49,deactivation,94,26 27,2,184,184
+49,deactivation,95,26 33,2,216,216
+49,deactivation,96,26 40,2,100,100
+49,deactivation,97,26 45,2,101,101
+49,deactivation,98,26 44,2,49,49
+49,deactivation,99,26 29,2,37,37
+49,deactivation,100,26 48,2,39,39
+49,deactivation,101,26 155,2,1,1
+49,deactivation,102,26 34,2,3,3
+49,deactivation,103,18 26,2,1,1
+49,deactivation,104,26 110,2,1,1
+49,deactivation,105,26 35,2,177,177
+49,deactivation,106,44 45 48,3,9,9
+49,deactivation,107,34 48 50 170,4,1,1
+49,deactivation,108,17,1,27,27
+49,deactivation,109,34 35,2,3,3
+49,deactivation,110,33 158,2,1,1
+49,deactivation,111,154,1,3,3
+49,deactivation,112,54,1,182,182
+49,deactivation,113,33 40 48,3,10,10
+49,deactivation,114,33 43,2,98,98
+49,deactivation,115,40 43,2,9,9
+49,deactivation,116,27 43,2,44,44
+49,deactivation,117,38 43,2,25,25
+49,deactivation,118,26 43,2,29,29
+49,deactivation,119,43 48,2,10,10
+49,deactivation,120,34 43,2,17,17
+49,deactivation,121,35 43,2,26,26
+49,deactivation,122,29 43,2,17,17
+49,deactivation,123,43 44,2,21,21
+49,deactivation,124,43 45,2,4,4
+49,deactivation,125,33 44 48,3,16,16
+49,deactivation,126,175,1,6,6
+49,deactivation,127,123,1,1,1
+49,deactivation,128,37,1,772,772
+49,deactivation,129,152,1,1,1
+49,deactivation,130,140,1,1,1
+49,deactivation,131,151,1,1,1
+49,deactivation,132,43,1,134,134
+49,deactivation,133,33 44,2,40,40
+49,deactivation,134,33 48,2,22,22
+49,deactivation,135,29 48,2,47,47
+49,deactivation,136,29 40 48,3,1,1
+49,deactivation,137,40 48,2,8,8
+49,deactivation,138,34 48,2,28,28
+49,deactivation,139,44 48,2,38,38
+49,deactivation,140,26,1,300,300
+49,deactivation,141,29,1,181,181
+49,deactivation,142,35,1,330,330
+49,deactivation,143,48,1,199,199
+49,deactivation,144,45,1,138,138
+49,deactivation,145,44 45,2,17,17
+49,deactivation,146,44,1,314,314
+49,deactivation,147,27 38,2,75,75
+49,deactivation,148,34,1,202,202
+49,deactivation,149,33,1,746,746
+49,deactivation,150,40,1,117,117
+49,deactivation,151,38,1,391,391
+49,deactivation,152,27,1,315,315
+49,deactivation,153,33 40,2,15,15
+49,deactivation,154,35 44,2,1,1
+50,activation,0,16 49,2,3230,3230
+50,activation,1,39 51,2,506,506
+50,activation,2,29 30 34 43 44,5,132,132
+50,deactivation,0,48,1,109,109
+50,deactivation,1,40,1,311,311
+50,deactivation,2,33,1,420,420
+50,deactivation,3,39,1,179,179
+50,deactivation,4,38,1,216,216
+50,deactivation,5,43,1,142,142
+50,deactivation,6,37,1,112,112
+50,deactivation,7,169,1,4,4
+50,deactivation,8,55,1,243,243
+50,deactivation,9,29,1,54,54
+50,deactivation,10,22,1,21,21
+50,deactivation,11,27,1,85,85
+50,deactivation,12,45,1,47,47
+50,deactivation,13,118,1,1,1
+50,deactivation,14,26,1,153,153
+50,deactivation,15,44,1,115,115
+50,deactivation,16,173,1,59,59
+50,deactivation,17,30,1,33,33
+50,deactivation,18,90,1,18,18
+50,deactivation,19,53,1,2,2
+50,deactivation,20,97,1,7,7
+50,deactivation,21,21,1,2,2
+50,deactivation,22,41,1,2,2
+50,deactivation,23,88,1,1,1
+50,deactivation,24,28,1,9,9
+50,deactivation,25,63,1,4,4
+50,deactivation,26,170,1,2,2
+50,deactivation,27,66,1,1,1
+50,deactivation,28,121,1,3,3
+50,deactivation,29,82,1,4,4
+50,deactivation,30,175,1,35,35
+50,deactivation,31,34 49,2,10,10
+50,deactivation,32,16 34,2,11,11
+50,deactivation,33,16 51,2,17,17
+50,deactivation,34,35,1,94,94
+50,deactivation,35,49 51,2,17,17
+50,deactivation,36,34 51,2,7,7
+50,deactivation,37,60,1,1,1
+50,deactivation,38,36,1,1,1
+50,deactivation,39,51,1,57,57
+50,deactivation,40,49,1,104,104
+50,deactivation,41,34,1,41,41
+50,deactivation,42,16,1,103,103
+51,activation,0,30 34 44,3,1598,1598
+51,activation,1,16 49,2,4191,4191
+51,deactivation,0,29,1,193,193
+51,deactivation,1,22,1,69,69
+51,deactivation,2,39,1,165,165
+51,deactivation,3,37,1,216,216
+51,deactivation,4,96,1,7,7
+51,deactivation,5,42,1,377,377
+51,deactivation,6,38,1,261,261
+51,deactivation,7,35,1,158,158
+51,deactivation,8,34,1,181,181
+51,deactivation,9,31,1,3,3
+51,deactivation,10,40,1,341,341
+51,deactivation,11,27,1,144,144
+51,deactivation,12,55,1,347,347
+51,deactivation,13,33,1,677,677
+51,deactivation,14,30,1,56,56
+51,deactivation,15,45,1,75,75
+51,deactivation,16,20,1,1,1
+51,deactivation,17,169,1,23,23
+51,deactivation,18,90,1,46,46
+51,deactivation,19,100,1,2,2
+51,deactivation,20,50,1,86,86
+51,deactivation,21,48,1,80,80
+51,deactivation,22,60,1,2,2
+51,deactivation,23,170,1,17,17
+51,deactivation,24,87,1,7,7
+51,deactivation,25,26,1,257,257
+51,deactivation,26,52,1,10,10
+51,deactivation,27,54,1,12,12
+51,deactivation,28,118,1,2,2
+51,deactivation,29,28,1,7,7
+51,deactivation,30,41,1,4,4
+51,deactivation,31,17,1,10,10
+51,deactivation,32,63,1,1,1
+51,deactivation,33,95,1,2,2
+51,deactivation,34,57,1,2,2
+51,deactivation,35,16 111,2,1,1
+51,deactivation,36,77,1,3,3
+51,deactivation,37,47,1,1,1
+51,deactivation,38,97,1,1,1
+51,deactivation,39,58,1,2,2
+51,deactivation,40,49 149,2,1,1
+51,deactivation,41,44,1,126,126
+51,deactivation,42,175,1,6,6
+51,deactivation,43,21,1,1,1
+51,deactivation,44,101,1,1,1
+51,deactivation,45,121,1,1,1
+51,deactivation,46,23,1,2,2
+51,deactivation,47,16 173,2,1,1
+51,deactivation,48,49,1,146,146
+51,deactivation,49,16,1,195,195
+52,activation,0,16 49,2,870,870
+52,deactivation,0,16,1,86,86
+52,deactivation,1,48,1,44,44
+52,deactivation,2,22,1,14,14
+52,deactivation,3,26,1,72,72
+52,deactivation,4,44,1,46,46
+52,deactivation,5,49,1,76,76
+52,deactivation,6,38,1,22,22
+52,deactivation,7,33,1,59,59
+52,deactivation,8,39,1,22,22
+52,deactivation,9,27,1,41,41
+52,deactivation,10,55,1,6,6
+52,deactivation,11,34,1,9,9
+52,deactivation,12,90,1,11,11
+52,deactivation,13,29,1,12,12
+52,deactivation,14,37,1,13,13
+52,deactivation,15,35,1,15,15
+52,deactivation,16,169,1,12,12
+52,deactivation,17,30,1,4,4
+52,deactivation,18,71,1,3,3
+52,deactivation,19,40,1,1,1
+52,deactivation,20,20,1,2,2
+52,deactivation,21,170,1,12,12
+52,deactivation,22,74,1,1,1
+52,deactivation,23,45,1,7,7
+52,deactivation,24,32,1,1,1
+52,deactivation,25,51,1,7,7
+52,deactivation,26,99,1,1,1
+52,deactivation,27,43,1,3,3
+52,deactivation,28,53,1,1,1
+53,activation,0,45,1,198,198
+53,activation,1,16 49,2,147,147
+53,deactivation,0,16,1,38,38
+53,deactivation,1,169,1,6,6
+53,deactivation,2,27,1,18,18
+53,deactivation,3,50,1,3,3
+53,deactivation,4,38,1,30,30
+53,deactivation,5,33,1,46,46
+53,deactivation,6,34,1,4,4
+53,deactivation,7,44,1,8,8
+53,deactivation,8,39,1,9,9
+53,deactivation,9,49 175,2,2,2
+53,deactivation,10,30,1,1,1
+53,deactivation,11,54,1,1,1
+53,deactivation,12,17,1,6,6
+53,deactivation,13,170,1,4,4
+53,deactivation,14,55,1,2,2
+53,deactivation,15,22,1,4,4
+53,deactivation,16,29,1,2,2
+53,deactivation,17,100,1,6,6
+53,deactivation,18,35,1,2,2
+53,deactivation,19,26 35 40 45,4,1,1
+53,deactivation,20,49 90,2,1,1
+53,deactivation,21,37,1,2,2
+53,deactivation,22,48,1,1,1
+53,deactivation,23,26,1,14,14
+53,deactivation,24,49,1,20,20
+54,activation,0,16 49,2,1774,1774
+54,activation,1,26 27 30 33 35 37 38 39 40 44 45 55,12,82,82
+54,deactivation,0,49,1,171,171
+54,deactivation,1,35,1,149,149
+54,deactivation,2,38,1,27,27
+54,deactivation,3,74,1,8,8
+54,deactivation,4,48,1,58,58
+54,deactivation,5,43,1,14,14
+54,deactivation,6,121,1,1,1
+54,deactivation,7,44,1,119,119
+54,deactivation,8,33,1,123,123
+54,deactivation,9,37,1,29,29
+54,deactivation,10,26,1,89,89
+54,deactivation,11,39,1,40,40
+54,deactivation,12,170,1,3,3
+54,deactivation,13,40,1,11,11
+54,deactivation,14,29,1,26,26
+54,deactivation,15,30,1,81,81
+54,deactivation,16,59,1,18,18
+54,deactivation,17,90,1,7,7
+54,deactivation,18,34,1,39,39
+54,deactivation,19,69,1,1,1
+54,deactivation,20,101,1,3,3
+54,deactivation,21,27,1,22,22
+54,deactivation,22,22,1,35,35
+54,deactivation,23,76,1,4,4
+54,deactivation,24,55,1,5,5
+54,deactivation,25,45,1,5,5
+54,deactivation,26,28,1,5,5
+54,deactivation,27,51,1,4,4
+54,deactivation,28,102,1,3,3
+54,deactivation,29,21,1,1,1
+54,deactivation,30,66,1,1,1
+54,deactivation,31,57,1,1,1
+54,deactivation,32,97,1,1,1
+54,deactivation,33,81,1,1,1
+54,deactivation,34,71,1,1,1
+54,deactivation,35,82,1,1,1
+54,deactivation,36,64,1,1,1
+54,deactivation,37,16,1,88,88
+55,activation,0,16 34,2,3668,3668
+55,activation,1,44 49,2,1942,1942
+55,activation,2,27 35,2,5264,5264
+55,activation,3,30 33 34 37 39 44 45 121,8,170,170
+55,deactivation,0,34,1,443,443
+55,deactivation,1,97,1,12,12
+55,deactivation,2,39,1,256,256
+55,deactivation,3,48,1,916,916
+55,deactivation,4,44,1,709,709
+55,deactivation,5,90,1,209,209
+55,deactivation,6,22,1,379,379
+55,deactivation,7,33,1,942,942
+55,deactivation,8,170,1,76,76
+55,deactivation,9,51,1,234,234
+55,deactivation,10,50,1,149,149
+55,deactivation,11,35,1,586,586
+55,deactivation,12,58,1,15,15
+55,deactivation,13,42,1,406,406
+55,deactivation,14,30,1,62,62
+55,deactivation,15,100,1,2,2
+55,deactivation,16,169,1,43,43
+55,deactivation,17,175,1,25,25
+55,deactivation,18,45,1,25,25
+55,deactivation,19,16 38,2,407,407
+55,deactivation,20,121,1,5,5
+55,deactivation,21,17,1,16,16
+55,deactivation,22,87,1,8,8
+55,deactivation,23,149,1,3,3
+55,deactivation,24,173,1,15,15
+55,deactivation,25,96,1,14,14
+55,deactivation,26,88,1,2,2
+55,deactivation,27,99,1,8,8
+55,deactivation,28,85,1,3,3
+55,deactivation,29,52,1,32,32
+55,deactivation,30,74,1,11,11
+55,deactivation,31,43,1,117,117
+55,deactivation,32,63,1,2,2
+55,deactivation,33,26,1,2220,2220
+55,deactivation,34,32,1,4,4
+55,deactivation,35,67,1,5,5
+55,deactivation,36,59,1,17,17
+55,deactivation,37,16 83,2,6,6
+55,deactivation,38,49 82,2,1,1
+55,deactivation,39,38 49,2,101,101
+55,deactivation,40,27 49,2,694,694
+55,deactivation,41,147,1,5,5
+55,deactivation,42,16 70,2,4,4
+55,deactivation,43,54,1,96,96
+55,deactivation,44,36,1,9,9
+55,deactivation,45,159,1,2,2
+55,deactivation,46,21,1,4,4
+55,deactivation,47,47,1,5,5
+55,deactivation,48,38 56,2,1,1
+55,deactivation,49,28,1,13,13
+55,deactivation,50,37,1,355,355
+55,deactivation,51,71,1,8,8
+55,deactivation,52,64,1,2,2
+55,deactivation,53,16 66,2,8,8
+55,deactivation,54,53,1,7,7
+55,deactivation,55,101,1,4,4
+55,deactivation,56,16 69,2,9,9
+55,deactivation,57,27 103,2,1,1
+55,deactivation,58,76,1,1,1
+55,deactivation,59,60,1,5,5
+55,deactivation,60,27 57,2,6,6
+55,deactivation,61,31,1,1,1
+55,deactivation,62,81,1,2,2
+55,deactivation,63,16 49 68,3,2,2
+55,deactivation,64,16 86,2,3,3
+55,deactivation,65,23,1,4,4
+55,deactivation,66,77,1,1,1
+55,deactivation,67,16 27,2,9,9
+55,deactivation,68,27,1,45,45
+55,deactivation,69,27 38,2,9,9
+55,deactivation,70,38,1,57,57
+55,deactivation,71,49,1,133,133
+55,deactivation,72,16,1,161,161
+55,deactivation,73,16 49,2,8,8
+56,activation,0,16 38 49,3,22,22
+56,deactivation,0,16,1,2,2
+56,deactivation,1,35,1,1,1
+56,deactivation,2,27,1,1,1
+56,deactivation,3,169,1,1,1
+56,deactivation,4,33,1,2,2
+56,deactivation,5,38,1,1,1
+56,deactivation,6,49,1,2,2
+56,deactivation,7,29,1,1,1
+57,activation,0,27,1,199,199
+57,activation,1,29 34 44 48 55,5,16,16
+57,deactivation,0,45,1,4,4
+57,deactivation,1,47,1,2,2
+57,deactivation,2,33,1,27,27
+57,deactivation,3,51,1,5,5
+57,deactivation,4,66,1,1,1
+57,deactivation,5,43,1,8,8
+57,deactivation,6,44,1,14,14
+57,deactivation,7,54,1,1,1
+57,deactivation,8,26,1,15,15
+57,deactivation,9,90,1,2,2
+57,deactivation,10,35,1,11,11
+57,deactivation,11,48,1,3,3
+57,deactivation,12,30,1,9,9
+57,deactivation,13,42,1,4,4
+57,deactivation,14,22,1,3,3
+57,deactivation,15,34,1,4,4
+57,deactivation,16,50,1,2,2
+57,deactivation,17,116,1,1,1
+57,deactivation,18,56,1,1,1
+57,deactivation,19,55,1,3,3
+57,deactivation,20,29,1,2,2
+57,deactivation,21,39,1,1,1
+58,activation,0,16 26,2,974,974
+58,activation,1,44 49,2,381,381
+58,activation,2,16 29 32 33 34 37 38 40 43 48 49 51 55 68 169 170,16,1,1
+58,deactivation,0,27,1,106,106
+58,deactivation,1,48,1,82,82
+58,deactivation,2,97,1,4,4
+58,deactivation,3,22,1,33,33
+58,deactivation,4,33,1,131,131
+58,deactivation,5,29,1,30,30
+58,deactivation,6,38,1,100,100
+58,deactivation,7,40,1,17,17
+58,deactivation,8,43,1,4,4
+58,deactivation,9,169,1,14,14
+58,deactivation,10,45,1,21,21
+58,deactivation,11,35,1,59,59
+58,deactivation,12,55,1,14,14
+58,deactivation,13,170,1,5,5
+58,deactivation,14,37,1,23,23
+58,deactivation,15,26,1,36,36
+58,deactivation,16,34,1,17,17
+58,deactivation,17,105,1,1,1
+58,deactivation,18,99,1,10,10
+58,deactivation,19,118,1,2,2
+58,deactivation,20,44,1,42,42
+58,deactivation,21,88,1,1,1
+58,deactivation,22,39,1,26,26
+58,deactivation,23,30,1,6,6
+58,deactivation,24,68,1,1,1
+58,deactivation,25,90,1,6,6
+58,deactivation,26,82,1,2,2
+58,deactivation,27,85,1,9,9
+58,deactivation,28,51,1,5,5
+58,deactivation,29,69,1,1,1
+58,deactivation,30,28,1,3,3
+58,deactivation,31,53,1,1,1
+58,deactivation,32,60,1,1,1
+58,deactivation,33,101,1,1,1
+58,deactivation,34,49,1,61,61
+58,deactivation,35,16,1,53,53
+59,activation,0,16 49,2,477,477
+59,activation,1,26 27 30 33 34 35 37 38 39 40 42 44 48 49 50 54 55 58 121,19,1,1
+59,deactivation,0,35,1,17,17
+59,deactivation,1,26,1,56,56
+59,deactivation,2,22,1,5,5
+59,deactivation,3,48,1,14,14
+59,deactivation,4,44,1,28,28
+59,deactivation,5,33,1,22,22
+59,deactivation,6,54,1,15,15
+59,deactivation,7,55,1,5,5
+59,deactivation,8,34,1,9,9
+59,deactivation,9,16,1,47,47
+59,deactivation,10,27,1,5,5
+59,deactivation,11,42,1,7,7
+59,deactivation,12,90,1,4,4
+59,deactivation,13,39,1,7,7
+59,deactivation,14,37,1,7,7
+59,deactivation,15,65,1,1,1
+59,deactivation,16,47,1,4,4
+59,deactivation,17,30,1,7,7
+59,deactivation,18,60,1,1,1
+59,deactivation,19,83,1,1,1
+59,deactivation,20,45,1,1,1
+59,deactivation,21,101,1,1,1
+59,deactivation,22,27 49,2,3,3
+59,deactivation,23,31 49,2,1,1
+59,deactivation,24,38,1,5,5
+59,deactivation,25,29,1,1,1
+59,deactivation,26,50,1,1,1
+59,deactivation,27,49,1,22,22
+60,activation,0,26 38,2,138,138
+60,activation,1,30 44,2,39,39
+60,activation,2,27 33 34 38 44 51,6,4,4
+60,deactivation,0,33,1,23,23
+60,deactivation,1,29,1,6,6
+60,deactivation,2,53,1,1,1
+60,deactivation,3,30,1,3,3
+60,deactivation,4,34,1,6,6
+60,deactivation,5,83,1,1,1
+60,deactivation,6,48,1,11,11
+60,deactivation,7,55,1,4,4
+60,deactivation,8,22,1,2,2
+60,deactivation,9,39,1,3,3
+60,deactivation,10,27,1,2,2
+60,deactivation,11,50,1,2,2
+60,deactivation,12,21,1,2,2
+60,deactivation,13,26,1,7,7
+60,deactivation,14,37,1,3,3
+60,deactivation,15,42,1,2,2
+60,deactivation,16,40,1,4,4
+60,deactivation,17,170,1,1,1
+60,deactivation,18,44 59,2,1,1
+60,deactivation,19,51,1,1,1
+60,deactivation,20,44,1,4,4
+60,deactivation,21,38,1,3,3
+61,activation,0,16 35 40 49,4,13,13
+61,deactivation,0,16,1,2,2
+61,deactivation,1,42,1,1,1
+61,deactivation,2,33,1,1,1
+61,deactivation,3,169,1,1,1
+61,deactivation,4,26 27,2,1,1
+63,activation,0,30 45,2,68,68
+63,activation,1,27 33 38,3,66,66
+63,deactivation,0,44,1,7,7
+63,deactivation,1,39,1,7,7
+63,deactivation,2,34,1,2,2
+63,deactivation,3,40,1,5,5
+63,deactivation,4,29,1,7,7
+63,deactivation,5,26,1,14,14
+63,deactivation,6,27,1,5,5
+63,deactivation,7,33,1,8,8
+63,deactivation,8,169,1,1,1
+63,deactivation,9,48,1,1,1
+63,deactivation,10,59,1,1,1
+63,deactivation,11,35,1,1,1
+63,deactivation,12,43,1,6,6
+63,deactivation,13,50,1,2,2
+63,deactivation,14,61 170,2,1,1
+63,deactivation,15,45,1,1,1
+63,deactivation,16,22,1,2,2
+63,deactivation,17,42,1,1,1
+63,deactivation,18,99,1,1,1
+63,deactivation,19,38,1,1,1
+63,deactivation,20,77,1,1,1
+63,deactivation,21,30,1,1,1
+64,activation,0,16 49,2,134,134
+64,deactivation,0,27,1,8,8
+64,deactivation,1,22,1,3,3
+64,deactivation,2,37,1,3,3
+64,deactivation,3,16,1,3,3
+64,deactivation,4,30,1,2,2
+64,deactivation,5,33,1,16,16
+64,deactivation,6,49,1,13,13
+64,deactivation,7,169,1,3,3
+64,deactivation,8,39,1,2,2
+64,deactivation,9,48,1,6,6
+64,deactivation,10,17,1,7,7
+64,deactivation,11,34,1,3,3
+64,deactivation,12,35,1,3,3
+64,deactivation,13,26,1,1,1
+64,deactivation,14,38,1,3,3
+64,deactivation,15,40,1,1,1
+64,deactivation,16,52 175,2,1,1
+64,deactivation,17,44,1,2,2
+64,deactivation,18,60,1,2,2
+65,activation,0,16 49,2,86,86
+65,deactivation,0,16,1,14,14
+65,deactivation,1,26,1,6,6
+65,deactivation,2,49,1,5,5
+65,deactivation,3,39,1,10,10
+65,deactivation,4,33,1,7,7
+65,deactivation,5,59,1,1,1
+65,deactivation,6,48,1,3,3
+65,deactivation,7,44,1,3,3
+65,deactivation,8,22 29,2,1,1
+65,deactivation,9,35 102,2,1,1
+66,activation,0,16 49,2,351,351
+66,activation,1,27 30 33 34 37 38 39 40 44 45 55,11,44,44
+66,deactivation,0,33,1,66,66
+66,deactivation,1,47,1,14,14
+66,deactivation,2,38,1,18,18
+66,deactivation,3,26,1,25,25
+66,deactivation,4,35,1,44,44
+66,deactivation,5,27,1,5,5
+66,deactivation,6,169,1,3,3
+66,deactivation,7,154,1,2,2
+66,deactivation,8,55,1,5,5
+66,deactivation,9,49,1,26,26
+66,deactivation,10,37,1,2,2
+66,deactivation,11,22,1,8,8
+66,deactivation,12,100,1,1,1
+66,deactivation,13,39,1,7,7
+66,deactivation,14,34,1,6,6
+66,deactivation,15,54,1,2,2
+66,deactivation,16,48,1,8,8
+66,deactivation,17,50,1,4,4
+66,deactivation,18,42,1,3,3
+66,deactivation,19,173,1,1,1
+66,deactivation,20,28,1,2,2
+66,deactivation,21,30,1,1,1
+66,deactivation,22,16 40,2,1,1
+66,deactivation,23,44,1,2,2
+66,deactivation,24,16,1,19,19
+67,activation,0,16 49,2,283,283
+67,activation,1,26 34 35 40 44 45 55,7,33,33
+67,deactivation,0,33,1,35,35
+67,deactivation,1,38,1,21,21
+67,deactivation,2,29,1,8,8
+67,deactivation,3,44,1,16,16
+67,deactivation,4,45,1,10,10
+67,deactivation,5,27,1,14,14
+67,deactivation,6,37,1,5,5
+67,deactivation,7,42,1,5,5
+67,deactivation,8,169,1,5,5
+67,deactivation,9,39,1,9,9
+67,deactivation,10,34,1,12,12
+67,deactivation,11,77,1,5,5
+67,deactivation,12,35,1,3,3
+67,deactivation,13,96,1,1,1
+67,deactivation,14,22,1,7,7
+67,deactivation,15,48,1,1,1
+67,deactivation,16,26,1,11,11
+67,deactivation,17,30,1,2,2
+67,deactivation,18,90,1,1,1
+67,deactivation,19,170,1,2,2
+67,deactivation,20,147,1,1,1
+67,deactivation,21,40 49,2,12,12
+67,deactivation,22,16 87,2,1,1
+67,deactivation,23,16,1,21,21
+67,deactivation,24,49,1,13,13
+67,deactivation,25,55,1,1,1
+68,activation,0,16 49,2,201,201
+68,deactivation,0,22,1,4,4
+68,deactivation,1,49,1,30,30
+68,deactivation,2,34,1,11,11
+68,deactivation,3,38,1,10,10
+68,deactivation,4,16,1,17,17
+68,deactivation,5,58,1,1,1
+68,deactivation,6,48,1,6,6
+68,deactivation,7,27,1,7,7
+68,deactivation,8,37,1,4,4
+68,deactivation,9,77,1,5,5
+68,deactivation,10,35,1,3,3
+68,deactivation,11,44,1,6,6
+68,deactivation,12,42,1,2,2
+68,deactivation,13,33,1,11,11
+68,deactivation,14,170,1,1,1
+68,deactivation,15,30,1,1,1
+68,deactivation,16,55,1,2,2
+68,deactivation,17,26,1,4,4
+68,deactivation,18,29,1,2,2
+68,deactivation,19,169,1,2,2
+68,deactivation,20,47,1,1,1
+68,deactivation,21,40,1,3,3
+68,deactivation,22,28,1,1,1
+68,deactivation,23,90,1,1,1
+68,deactivation,24,39,1,1,1
+68,deactivation,25,54,1,1,1
+69,activation,0,16 49,2,153,153
+69,activation,1,26 27 30 33 34 35 37 38 39 40 42 44 45 47 54 55 90 121,18,4,4
+69,deactivation,0,16,1,13,13
+69,deactivation,1,35,1,9,9
+69,deactivation,2,33,1,15,15
+69,deactivation,3,47,1,8,8
+69,deactivation,4,29,1,5,5
+69,deactivation,5,170,1,2,2
+69,deactivation,6,38,1,5,5
+69,deactivation,7,22,1,2,2
+69,deactivation,8,34,1,5,5
+69,deactivation,9,39,1,2,2
+69,deactivation,10,55,1,1,1
+69,deactivation,11,27,1,7,7
+69,deactivation,12,48,1,1,1
+69,deactivation,13,37,1,2,2
+69,deactivation,14,169,1,1,1
+69,deactivation,15,149,1,1,1
+69,deactivation,16,49 83,2,1,1
+69,deactivation,17,44,1,1,1
+69,deactivation,18,30,1,2,2
+69,deactivation,19,26,1,6,6
+69,deactivation,20,154 175,2,1,1
+69,deactivation,21,49,1,9,9
+70,activation,0,16 26 49,3,27,27
+70,deactivation,0,90,1,1,1
+70,deactivation,1,33,1,3,3
+70,deactivation,2,55,1,1,1
+70,deactivation,3,16,1,6,6
+70,deactivation,4,37,1,1,1
+70,deactivation,5,170,1,1,1
+70,deactivation,6,27,1,1,1
+70,deactivation,7,26 30,2,1,1
+70,deactivation,8,34 35,2,1,1
+70,deactivation,9,48,1,2,2
+70,deactivation,10,38 40,2,1,1
+71,activation,0,16 49,2,200,200
+71,deactivation,0,44,1,20,20
+71,deactivation,1,26,1,22,22
+71,deactivation,2,33,1,13,13
+71,deactivation,3,52,1,4,4
+71,deactivation,4,16,1,23,23
+71,deactivation,5,39,1,4,4
+71,deactivation,6,27,1,8,8
+71,deactivation,7,54,1,3,3
+71,deactivation,8,37,1,6,6
+71,deactivation,9,35,1,4,4
+71,deactivation,10,49,1,10,10
+71,deactivation,11,42,1,4,4
+71,deactivation,12,28,1,1,1
+71,deactivation,13,22,1,1,1
+71,deactivation,14,170,1,1,1
+71,deactivation,15,45,1,2,2
+71,deactivation,16,34,1,2,2
+72,activation,0,16 27 33 35 43 48 49 51 55,9,3,3
+73,activation,0,16 49,2,33,33
+73,deactivation,0,49,1,5,5
+73,deactivation,1,38,1,5,5
+73,deactivation,2,40,1,1,1
+73,deactivation,3,43,1,1,1
+73,deactivation,4,22,1,1,1
+73,deactivation,5,30,1,1,1
+73,deactivation,6,76,1,1,1
+73,deactivation,7,16,1,4,4
+73,deactivation,8,90,1,1,1
+73,deactivation,9,44,1,1,1
+74,activation,0,16 49,2,301,301
+74,deactivation,0,49,1,41,41
+74,deactivation,1,16,1,24,24
+74,deactivation,2,38,1,9,9
+74,deactivation,3,44,1,12,12
+74,deactivation,4,35,1,21,21
+74,deactivation,5,54,1,18,18
+74,deactivation,6,27,1,6,6
+74,deactivation,7,29,1,5,5
+74,deactivation,8,40,1,6,6
+74,deactivation,9,26,1,10,10
+74,deactivation,10,34,1,7,7
+74,deactivation,11,48,1,3,3
+74,deactivation,12,37,1,5,5
+74,deactivation,13,30,1,2,2
+74,deactivation,14,22,1,2,2
+74,deactivation,15,33,1,20,20
+74,deactivation,16,55,1,3,3
+74,deactivation,17,45,1,1,1
+74,deactivation,18,169,1,1,1
+74,deactivation,19,65,1,1,1
+74,deactivation,20,90,1,2,2
+74,deactivation,21,96,1,1,1
+74,deactivation,22,42,1,2,2
+74,deactivation,23,28,1,1,1
+74,deactivation,24,39,1,4,4
+74,deactivation,25,97,1,1,1
+74,deactivation,26,114,1,1,1
+74,deactivation,27,170,1,1,1
+76,activation,0,16 49,2,166,166
+76,deactivation,0,16,1,12,12
+76,deactivation,1,44,1,10,10
+76,deactivation,2,29,1,2,2
+76,deactivation,3,35,1,6,6
+76,deactivation,4,49,1,23,23
+76,deactivation,5,30,1,3,3
+76,deactivation,6,33,1,8,8
+76,deactivation,7,40,1,8,8
+76,deactivation,8,38,1,3,3
+76,deactivation,9,55,1,2,2
+76,deactivation,10,37,1,6,6
+76,deactivation,11,22,1,4,4
+76,deactivation,12,27,1,4,4
+76,deactivation,13,48,1,3,3
+76,deactivation,14,39,1,2,2
+76,deactivation,15,34 41,2,1,1
+76,deactivation,16,42,1,2,2
+77,activation,0,16 49,2,674,674
+77,deactivation,0,43,1,5,5
+77,deactivation,1,34,1,35,35
+77,deactivation,2,44,1,20,20
+77,deactivation,3,49,1,79,79
+77,deactivation,4,33,1,29,29
+77,deactivation,5,39,1,8,8
+77,deactivation,6,35,1,5,5
+77,deactivation,7,51,1,3,3
+77,deactivation,8,48,1,15,15
+77,deactivation,9,37,1,8,8
+77,deactivation,10,27,1,53,53
+77,deactivation,11,38,1,18,18
+77,deactivation,12,26,1,9,9
+77,deactivation,13,16,1,47,47
+77,deactivation,14,22,1,6,6
+77,deactivation,15,40,1,14,14
+77,deactivation,16,67,1,7,7
+77,deactivation,17,96,1,1,1
+77,deactivation,18,68,1,7,7
+77,deactivation,19,92,1,2,2
+77,deactivation,20,45,1,1,1
+77,deactivation,21,29,1,4,4
+77,deactivation,22,90,1,2,2
+77,deactivation,23,55,1,3,3
+77,deactivation,24,169,1,2,2
+77,deactivation,25,101,1,2,2
+77,deactivation,26,85,1,3,3
+77,deactivation,27,23,1,1,1
+77,deactivation,28,28,1,1,1
+77,deactivation,29,118,1,1,1
+77,deactivation,30,76,1,1,1
+77,deactivation,31,30,1,1,1
+77,deactivation,32,170,1,1,1
+78,activation,0,16 22 26 27 30 33 35 38 39 40 45 49 55 90,14,2,2
+80,activation,0,16 26 27 30 34 38 40 44 45 48 49 55,12,3,3
+80,deactivation,0,16,1,1,1
+80,deactivation,1,44,1,1,1
+80,deactivation,2,30,1,1,1
+81,activation,0,16 30 49,3,61,61
+81,deactivation,0,55,1,3,3
+81,deactivation,1,26,1,3,3
+81,deactivation,2,49,1,5,5
+81,deactivation,3,16,1,4,4
+81,deactivation,4,33,1,3,3
+81,deactivation,5,27,1,1,1
+81,deactivation,6,35,1,4,4
+81,deactivation,7,65,1,1,1
+81,deactivation,8,54,1,2,2
+81,deactivation,9,39,1,1,1
+81,deactivation,10,38,1,1,1
+81,deactivation,11,34,1,4,4
+81,deactivation,12,22,1,2,2
+82,activation,0,16 49,2,344,344
+82,activation,1,16 22 26 27 28 30 33 34 35 37 38 39 40 42 44 45 48 50 87 121,20,3,3
+82,deactivation,0,38,1,30,30
+82,deactivation,1,44,1,10,10
+82,deactivation,2,49,1,29,29
+82,deactivation,3,87,1,16,16
+82,deactivation,4,48,1,10,10
+82,deactivation,5,45,1,9,9
+82,deactivation,6,30,1,9,9
+82,deactivation,7,95,1,8,8
+82,deactivation,8,35,1,13,13
+82,deactivation,9,22,1,5,5
+82,deactivation,10,26,1,7,7
+82,deactivation,11,34,1,1,1
+82,deactivation,12,94,1,3,3
+82,deactivation,13,39,1,5,5
+82,deactivation,14,40,1,1,1
+82,deactivation,15,90,1,2,2
+82,deactivation,16,50,1,5,5
+82,deactivation,17,27,1,6,6
+82,deactivation,18,97,1,1,1
+82,deactivation,19,169,1,1,1
+82,deactivation,20,149,1,2,2
+82,deactivation,21,37,1,2,2
+82,deactivation,22,42,1,1,1
+82,deactivation,23,58,1,1,1
+82,deactivation,24,33,1,37,37
+82,deactivation,25,16,1,15,15
+83,activation,0,55,1,124,124
+83,activation,1,16 26 27 29 30 33 34 35 37 38 40 43 45 48 49,15,3,3
+83,deactivation,0,49,1,9,9
+83,deactivation,1,16,1,10,10
+83,deactivation,2,33,1,6,6
+83,deactivation,3,57,1,1,1
+83,deactivation,4,35,1,24,24
+83,deactivation,5,26,1,17,17
+83,deactivation,6,29,1,2,2
+83,deactivation,7,69,1,1,1
+83,deactivation,8,34,1,2,2
+83,deactivation,9,66,1,4,4
+83,deactivation,10,38,1,2,2
+83,deactivation,11,39,1,4,4
+83,deactivation,12,44 59,2,1,1
+83,deactivation,13,22,1,3,3
+85,activation,0,16 49,2,393,393
+85,activation,1,16 22 26 27 29 30 33 34 35 38 39 40 44 45 55 90 121,17,9,9
+85,deactivation,0,22,1,8,8
+85,deactivation,1,49,1,39,39
+85,deactivation,2,58,1,20,20
+85,deactivation,3,26,1,20,20
+85,deactivation,4,169,1,4,4
+85,deactivation,5,33,1,46,46
+85,deactivation,6,97,1,1,1
+85,deactivation,7,37,1,5,5
+85,deactivation,8,39,1,13,13
+85,deactivation,9,27,1,27,27
+85,deactivation,10,44,1,10,10
+85,deactivation,11,77,1,1,1
+85,deactivation,12,118,1,1,1
+85,deactivation,13,55,1,3,3
+85,deactivation,14,38,1,28,28
+85,deactivation,15,48,1,10,10
+85,deactivation,16,96,1,1,1
+85,deactivation,17,104,1,2,2
+85,deactivation,18,45,1,6,6
+85,deactivation,19,42,1,1,1
+85,deactivation,20,35,1,6,6
+85,deactivation,21,170,1,3,3
+85,deactivation,22,30,1,1,1
+85,deactivation,23,34,1,4,4
+85,deactivation,24,29,1,1,1
+85,deactivation,25,90,1,2,2
+85,deactivation,26,40,1,2,2
+85,deactivation,27,149,1,1,1
+85,deactivation,28,50,1,1,1
+85,deactivation,29,16,1,14,14
+86,activation,0,16 30 49,3,96,96
+86,deactivation,0,38,1,6,6
+86,deactivation,1,26,1,7,7
+86,deactivation,2,49,1,5,5
+86,deactivation,3,22,1,2,2
+86,deactivation,4,34 44 121,3,1,1
+86,deactivation,5,33,1,9,9
+86,deactivation,6,36,1,2,2
+86,deactivation,7,175,1,1,1
+86,deactivation,8,35,1,9,9
+86,deactivation,9,40,1,3,3
+86,deactivation,10,39,1,3,3
+86,deactivation,11,37,1,3,3
+86,deactivation,12,16,1,4,4
+86,deactivation,13,45,1,3,3
+86,deactivation,14,23,1,1,1
+87,activation,0,16 49,2,864,864
+87,activation,1,16 26 27 28 33 34 35 37 38 39 43 44 45 121,14,5,5
+87,deactivation,0,48,1,32,32
+87,deactivation,1,82,1,36,36
+87,deactivation,2,49,1,82,82
+87,deactivation,3,35,1,60,60
+87,deactivation,4,38,1,53,53
+87,deactivation,5,39,1,10,10
+87,deactivation,6,33,1,109,109
+87,deactivation,7,26,1,25,25
+87,deactivation,8,20,1,1,1
+87,deactivation,9,27,1,18,18
+87,deactivation,10,28,1,4,4
+87,deactivation,11,45,1,12,12
+87,deactivation,12,44,1,23,23
+87,deactivation,13,43,1,11,11
+87,deactivation,14,22,1,15,15
+87,deactivation,15,37,1,21,21
+87,deactivation,16,51,1,8,8
+87,deactivation,17,40,1,4,4
+87,deactivation,18,34,1,13,13
+87,deactivation,19,90,1,5,5
+87,deactivation,20,96,1,3,3
+87,deactivation,21,30,1,11,11
+87,deactivation,22,173,1,1,1
+87,deactivation,23,29,1,5,5
+87,deactivation,24,170,1,2,2
+87,deactivation,25,169,1,6,6
+87,deactivation,26,16 21,2,1,1
+87,deactivation,27,88,1,2,2
+87,deactivation,28,55,1,1,1
+87,deactivation,29,63,1,1,1
+87,deactivation,30,16 23,2,1,1
+87,deactivation,31,16,1,33,33
+88,activation,0,16 49,2,199,199
+88,activation,1,27 29 30 34 42 44 48 49 50 87,10,3,3
+88,deactivation,0,33,1,24,24
+88,deactivation,1,55,1,4,4
+88,deactivation,2,16,1,23,23
+88,deactivation,3,35,1,11,11
+88,deactivation,4,40,1,1,1
+88,deactivation,5,28,1,3,3
+88,deactivation,6,169,1,1,1
+88,deactivation,7,45,1,9,9
+88,deactivation,8,34,1,3,3
+88,deactivation,9,48,1,9,9
+88,deactivation,10,44,1,7,7
+88,deactivation,11,26,1,4,4
+88,deactivation,12,39,1,3,3
+88,deactivation,13,22,1,3,3
+88,deactivation,14,38,1,3,3
+88,deactivation,15,97,1,1,1
+88,deactivation,16,31,1,1,1
+88,deactivation,17,37,1,2,2
+88,deactivation,18,87,1,2,2
+88,deactivation,19,54,1,2,2
+88,deactivation,20,30,1,3,3
+88,deactivation,21,170,1,1,1
+88,deactivation,22,29,1,2,2
+88,deactivation,23,49,1,11,11
+89,activation,0,16 26 30 40 49,5,21,21
+89,deactivation,0,38,1,4,4
+89,deactivation,1,44,1,2,2
+89,deactivation,2,16,1,2,2
+89,deactivation,3,22,1,3,3
+89,deactivation,4,29,1,1,1
+89,deactivation,5,26 40,2,1,1
+89,deactivation,6,55,1,1,1
+89,deactivation,7,35,1,1,1
+90,activation,0,16 49,2,1771,1771
+90,activation,1,26 33 34 37 44 121,6,144,144
+90,deactivation,0,121,1,99,99
+90,deactivation,1,26,1,148,148
+90,deactivation,2,34,1,551,551
+90,deactivation,3,45,1,123,123
+90,deactivation,4,85,1,1,1
+90,deactivation,5,16,1,59,59
+90,deactivation,6,38,1,104,104
+90,deactivation,7,55,1,12,12
+90,deactivation,8,35,1,46,46
+90,deactivation,9,29,1,9,9
+90,deactivation,10,74,1,1,1
+90,deactivation,11,42,1,30,30
+90,deactivation,12,30,1,67,67
+90,deactivation,13,48,1,8,8
+90,deactivation,14,99,1,2,2
+90,deactivation,15,33,1,35,35
+90,deactivation,16,51,1,25,25
+90,deactivation,17,37,1,18,18
+90,deactivation,18,50,1,17,17
+90,deactivation,19,44,1,6,6
+90,deactivation,20,169,1,4,4
+90,deactivation,21,87,1,2,2
+90,deactivation,22,27,1,31,31
+90,deactivation,23,17,1,3,3
+90,deactivation,24,59,1,2,2
+90,deactivation,25,40,1,5,5
+90,deactivation,26,49 149,2,1,1
+90,deactivation,27,58,1,5,5
+90,deactivation,28,170,1,4,4
+90,deactivation,29,22,1,2,2
+90,deactivation,30,21,1,1,1
+90,deactivation,31,54,1,1,1
+90,deactivation,32,103,1,1,1
+90,deactivation,33,88,1,1,1
+90,deactivation,34,52,1,1,1
+90,deactivation,35,43,1,21,21
+90,deactivation,36,92,1,1,1
+90,deactivation,37,49,1,41,41
+92,activation,0,16 40 49,3,35,35
+92,deactivation,0,33,1,2,2
+92,deactivation,1,35,1,3,3
+92,deactivation,2,16,1,4,4
+92,deactivation,3,38,1,3,3
+92,deactivation,4,34,1,4,4
+92,deactivation,5,27,1,4,4
+92,deactivation,6,39,1,1,1
+92,deactivation,7,55,1,1,1
+92,deactivation,8,22,1,1,1
+93,activation,0,26 40 49,3,88,88
+93,deactivation,0,22,1,6,6
+93,deactivation,1,16,1,6,6
+93,deactivation,2,51,1,1,1
+93,deactivation,3,33,1,12,12
+93,deactivation,4,38,1,15,15
+93,deactivation,5,49,1,3,3
+93,deactivation,6,27,1,2,2
+93,deactivation,7,39,1,1,1
+93,deactivation,8,48,1,4,4
+93,deactivation,9,90,1,1,1
+94,activation,0,16 26 27 33 40 49,6,56,56
+94,deactivation,0,16,1,8,8
+94,deactivation,1,45,1,3,3
+94,deactivation,2,33,1,11,11
+94,deactivation,3,49,1,4,4
+94,deactivation,4,26 82,2,1,1
+94,deactivation,5,35,1,5,5
+94,deactivation,6,44,1,1,1
+94,deactivation,7,39,1,2,2
+94,deactivation,8,99,1,2,2
+94,deactivation,9,22,1,2,2
+95,activation,0,16 49,2,137,137
+95,activation,1,16 26 27 28 30 33 34 35 37 38 39 40 44 45 48 51 55 121,18,6,6
+95,deactivation,0,34,1,5,5
+95,deactivation,1,48,1,9,9
+95,deactivation,2,35,1,7,7
+95,deactivation,3,44,1,3,3
+95,deactivation,4,33,1,30,30
+95,deactivation,5,51,1,2,2
+95,deactivation,6,49,1,11,11
+95,deactivation,7,45,1,8,8
+95,deactivation,8,27,1,5,5
+95,deactivation,9,38,1,2,2
+95,deactivation,10,55,1,3,3
+95,deactivation,11,16 173,2,5,5
+95,deactivation,12,16 85,2,1,1
+95,deactivation,13,64,1,1,1
+95,deactivation,14,16 26,2,1,1
+95,deactivation,15,96,1,1,1
+95,deactivation,16,63,1,1,1
+95,deactivation,17,88,1,1,1
+95,deactivation,18,16,1,4,4
+96,activation,0,44 48,2,97,97
+96,activation,1,26 38,2,132,132
+96,deactivation,0,37,1,6,6
+96,deactivation,1,33,1,12,12
+96,deactivation,2,44,1,12,12
+96,deactivation,3,39,1,7,7
+96,deactivation,4,45,1,12,12
+96,deactivation,5,35,1,11,11
+96,deactivation,6,43,1,3,3
+96,deactivation,7,55,1,5,5
+96,deactivation,8,82,1,2,2
+96,deactivation,9,58,1,1,1
+96,deactivation,10,173,1,1,1
+96,deactivation,11,54 74,2,1,1
+96,deactivation,12,42,1,9,9
+96,deactivation,13,50,1,2,2
+96,deactivation,14,29,1,4,4
+96,deactivation,15,40,1,4,4
+96,deactivation,16,22,1,2,2
+96,deactivation,17,48 88,2,1,1
+96,deactivation,18,34,1,4,4
+96,deactivation,19,90,1,1,1
+96,deactivation,20,30 38,2,2,2
+96,deactivation,21,104,1,1,1
+96,deactivation,22,68,1,1,1
+96,deactivation,23,26,1,1,1
+96,deactivation,24,38,1,2,2
+96,deactivation,25,48,1,5,5
+97,activation,0,26,1,120,120
+97,activation,1,48,1,136,136
+97,deactivation,0,34,1,15,15
+97,deactivation,1,51,1,2,2
+97,deactivation,2,50,1,3,3
+97,deactivation,3,35,1,10,10
+97,deactivation,4,30,1,9,9
+97,deactivation,5,77,1,5,5
+97,deactivation,6,33,1,19,19
+97,deactivation,7,38,1,6,6
+97,deactivation,8,44,1,7,7
+97,deactivation,9,20,1,1,1
+97,deactivation,10,22,1,8,8
+97,deactivation,11,58,1,3,3
+97,deactivation,12,29,1,2,2
+97,deactivation,13,54,1,1,1
+97,deactivation,14,42,1,7,7
+97,deactivation,15,68,1,2,2
+97,deactivation,16,33 45,2,2,2
+97,deactivation,17,40 45,2,11,11
+97,deactivation,18,40 48,2,1,1
+97,deactivation,19,37,1,2,2
+97,deactivation,20,67,1,1,1
+97,deactivation,21,43,1,2,2
+97,deactivation,22,88,1,1,1
+97,deactivation,23,170,1,1,1
+97,deactivation,24,87,1,1,1
+97,deactivation,25,45,1,4,4
+97,deactivation,26,40,1,1,1
+99,activation,0,16 49,2,394,394
+99,activation,1,16 22 26 27 28 29 30 33 35 37 38 39 40 42 45 55 58 63 90 169,20,1,1
+99,deactivation,0,49,1,28,28
+99,deactivation,1,58,1,32,32
+99,deactivation,2,34,1,8,8
+99,deactivation,3,38,1,23,23
+99,deactivation,4,29,1,6,6
+99,deactivation,5,149,1,7,7
+99,deactivation,6,28,1,4,4
+99,deactivation,7,33,1,42,42
+99,deactivation,8,26,1,19,19
+99,deactivation,9,44,1,6,6
+99,deactivation,10,22,1,7,7
+99,deactivation,11,170,1,4,4
+99,deactivation,12,40,1,11,11
+99,deactivation,13,37,1,3,3
+99,deactivation,14,55,1,4,4
+99,deactivation,15,39,1,3,3
+99,deactivation,16,27,1,12,12
+99,deactivation,17,16 27 55 58,4,1,1
+99,deactivation,18,35,1,13,13
+99,deactivation,19,169,1,7,7
+99,deactivation,20,23,1,1,1
+99,deactivation,21,16 42,2,1,1
+99,deactivation,22,175,1,1,1
+99,deactivation,23,48,1,6,6
+99,deactivation,24,77,1,1,1
+99,deactivation,25,30,1,1,1
+99,deactivation,26,45,1,1,1
+99,deactivation,27,16,1,17,17
+100,activation,0,16 49,2,69,69
+100,activation,1,26 27 29 30 33 34 35 37 38 40 44 45 48 51 53 55 175 187,18,1,1
+100,deactivation,0,169,1,5,5
+100,deactivation,1,60,1,1,1
+100,deactivation,2,49,1,10,10
+100,deactivation,3,16,1,11,11
+100,deactivation,4,26,1,4,4
+100,deactivation,5,38,1,3,3
+100,deactivation,6,27,1,3,3
+100,deactivation,7,33,1,3,3
+100,deactivation,8,55,1,2,2
+100,deactivation,9,118,1,1,1
+100,deactivation,10,40,1,2,2
+100,deactivation,11,44,1,1,1
+100,deactivation,12,53,1,2,2
+100,deactivation,13,35 170,2,1,1
+101,activation,0,26 38,2,167,167
+101,activation,1,44 55,2,37,37
+101,deactivation,0,51,1,2,2
+101,deactivation,1,54,1,3,3
+101,deactivation,2,39,1,3,3
+101,deactivation,3,33,1,25,25
+101,deactivation,4,58,1,1,1
+101,deactivation,5,43,1,4,4
+101,deactivation,6,34,1,4,4
+101,deactivation,7,29,1,3,3
+101,deactivation,8,30,1,5,5
+101,deactivation,9,37,1,6,6
+101,deactivation,10,48,1,9,9
+101,deactivation,11,27,1,11,11
+101,deactivation,12,35,1,7,7
+101,deactivation,13,45,1,3,3
+101,deactivation,14,22,1,2,2
+101,deactivation,15,114,1,1,1
+101,deactivation,16,50,1,1,1
+101,deactivation,17,68,1,1,1
+101,deactivation,18,32,1,1,1
+101,deactivation,19,20,1,1,1
+101,deactivation,20,147,1,1,1
+101,deactivation,21,40,1,2,2
+101,deactivation,22,77,1,1,1
+101,deactivation,23,90,1,5,5
+101,deactivation,24,170,1,3,3
+101,deactivation,25,169,1,1,1
+101,deactivation,26,82,1,2,2
+101,deactivation,27,26,1,4,4
+101,deactivation,28,44,1,2,2
+101,deactivation,29,38,1,5,5
+101,deactivation,30,55,1,1,1
+102,activation,0,16 30 40 49 55,5,54,54
+102,deactivation,0,16,1,8,8
+102,deactivation,1,27,1,2,2
+102,deactivation,2,44,1,2,2
+102,deactivation,3,33,1,7,7
+102,deactivation,4,26,1,2,2
+102,deactivation,5,49,1,5,5
+102,deactivation,6,90,1,1,1
+102,deactivation,7,121,1,1,1
+102,deactivation,8,22 35,2,2,2
+102,deactivation,9,38,1,1,1
+102,deactivation,10,54,1,2,2
+102,deactivation,11,30,1,1,1
+103,activation,0,16 49,2,88,88
+103,deactivation,0,33,1,8,8
+103,deactivation,1,16,1,9,9
+103,deactivation,2,39,1,4,4
+103,deactivation,3,44,1,5,5
+103,deactivation,4,49,1,9,9
+103,deactivation,5,27,1,8,8
+103,deactivation,6,38,1,7,7
+103,deactivation,7,40,1,1,1
+103,deactivation,8,55,1,2,2
+103,deactivation,9,22,1,1,1
+103,deactivation,10,34 170,2,1,1
+103,deactivation,11,29,1,1,1
+103,deactivation,12,90,1,1,1
+104,activation,0,16 49,2,96,96
+104,deactivation,0,38,1,7,7
+104,deactivation,1,44,1,3,3
+104,deactivation,2,49,1,7,7
+104,deactivation,3,27,1,18,18
+104,deactivation,4,82,1,1,1
+104,deactivation,5,33,1,10,10
+104,deactivation,6,39,1,2,2
+104,deactivation,7,16,1,6,6
+104,deactivation,8,35,1,1,1
+104,deactivation,9,51,1,2,2
+104,deactivation,10,37,1,2,2
+104,deactivation,11,26,1,2,2
+104,deactivation,12,34,1,1,1
+105,activation,0,16 26 40 49,4,43,43
+105,deactivation,0,16,1,9,9
+105,deactivation,1,27,1,3,3
+105,deactivation,2,34,1,3,3
+105,deactivation,3,33,1,1,1
+105,deactivation,4,44 48,2,1,1
+105,deactivation,5,49,1,3,3
+105,deactivation,6,38,1,4,4
+105,deactivation,7,58,1,2,2
+105,deactivation,8,20,1,1,1
+105,deactivation,9,35,1,1,1
+105,deactivation,10,63,1,1,1
+105,deactivation,11,26,1,1,1
+110,activation,0,16 22 26 27 30 35 38 39 40 45 49 55,12,3,3
+110,deactivation,0,26,1,1,1
+110,deactivation,1,16 48,2,2,2
+111,activation,0,16 38 49 55,4,41,41
+111,deactivation,0,26,1,6,6
+111,deactivation,1,27,1,6,6
+111,deactivation,2,48,1,5,5
+111,deactivation,3,16,1,1,1
+111,deactivation,4,49,1,1,1
+111,deactivation,5,90,1,2,2
+111,deactivation,6,22,1,1,1
+111,deactivation,7,51,1,1,1
+112,activation,0,16 26 27 35 38 40 49,7,21,21
+112,deactivation,0,45,1,4,4
+112,deactivation,1,16,1,1,1
+112,deactivation,2,33,1,1,1
+112,deactivation,3,49,1,2,2
+112,deactivation,4,22,1,2,2
+112,deactivation,5,38,1,1,1
+112,deactivation,6,34 44,2,1,1
+112,deactivation,7,51,1,1,1
+114,activation,0,16 49,2,110,110
+114,activation,1,26 27 30 33 34 35 37 38 39 40 44 45 55 90,14,5,5
+114,deactivation,0,26,1,12,12
+114,deactivation,1,33,1,5,5
+114,deactivation,2,16,1,18,18
+114,deactivation,3,39,1,4,4
+114,deactivation,4,48,1,2,2
+114,deactivation,5,30,1,2,2
+114,deactivation,6,37,1,3,3
+114,deactivation,7,38 55,2,1,1
+114,deactivation,8,35,1,7,7
+114,deactivation,9,90,1,1,1
+114,deactivation,10,51,1,2,2
+114,deactivation,11,49 74,2,2,2
+114,deactivation,12,44,1,3,3
+114,deactivation,13,102,1,1,1
+114,deactivation,14,170,1,1,1
+114,deactivation,15,22,1,2,2
+114,deactivation,16,40 49,2,1,1
+114,deactivation,17,29,1,2,2
+114,deactivation,18,49,1,6,6
+115,activation,0,38 49,2,93,93
+115,deactivation,0,49,1,8,8
+115,deactivation,1,38,1,2,2
+115,deactivation,2,26,1,16,16
+115,deactivation,3,16,1,8,8
+115,deactivation,4,39,1,3,3
+115,deactivation,5,33,1,9,9
+115,deactivation,6,22,1,5,5
+115,deactivation,7,35,1,5,5
+115,deactivation,8,43,1,2,2
+115,deactivation,9,34 121,2,2,2
+115,deactivation,10,30,1,1,1
+115,deactivation,11,122,1,1,1
+115,deactivation,12,27,1,1,1
+116,activation,0,16 45 49 55,4,18,18
+116,deactivation,0,49,1,2,2
+116,deactivation,1,27,1,2,2
+116,deactivation,2,45,1,2,2
+116,deactivation,3,33,1,1,1
+116,deactivation,4,26,1,2,2
+116,deactivation,5,54,1,1,1
+116,deactivation,6,34,1,1,1
+117,activation,0,16 22 26 27 29 30 33 35 38 39 40 43 45 49 55,15,2,2
+118,activation,0,55,1,73,73
+118,activation,1,26 27 33 35 38,5,65,65
+118,deactivation,0,27,1,9,9
+118,deactivation,1,33,1,18,18
+118,deactivation,2,39,1,6,6
+118,deactivation,3,34,1,2,2
+118,deactivation,4,38,1,13,13
+118,deactivation,5,42,1,3,3
+118,deactivation,6,40,1,5,5
+118,deactivation,7,50,1,1,1
+118,deactivation,8,29,1,2,2
+118,deactivation,9,58 85,2,1,1
+118,deactivation,10,48,1,2,2
+118,deactivation,11,45 55,2,2,2
+118,deactivation,12,53 169,2,1,1
+118,deactivation,13,51,1,2,2
+118,deactivation,14,90,1,1,1
+118,deactivation,15,22,1,4,4
+118,deactivation,16,30,1,1,1
+118,deactivation,17,170,1,2,2
+118,deactivation,18,35,1,1,1
+118,deactivation,19,43 52,2,1,1
+120,activation,0,16 30 34 35 38 40 42 44 45 49 50 55,12,2,2
+120,deactivation,0,33,1,6,6
+121,activation,0,38,1,979,979
+121,activation,1,34 44,2,1214,1214
+121,deactivation,0,27,1,6,6
+121,deactivation,1,39,1,565,565
+121,deactivation,2,36,1,3,3
+121,deactivation,3,33,1,334,334
+121,deactivation,4,42,1,86,86
+121,deactivation,5,51,1,102,102
+121,deactivation,6,50,1,46,46
+121,deactivation,7,47,1,12,12
+121,deactivation,8,87,1,9,9
+121,deactivation,9,30,1,36,36
+121,deactivation,10,43,1,98,98
+121,deactivation,11,48,1,30,30
+121,deactivation,12,76,1,1,1
+121,deactivation,13,37,1,71,71
+121,deactivation,14,67,1,3,3
+121,deactivation,15,55,1,25,25
+121,deactivation,16,65,1,2,2
+121,deactivation,17,31,1,3,3
+121,deactivation,18,29,1,22,22
+121,deactivation,19,40,1,27,27
+121,deactivation,20,54,1,13,13
+121,deactivation,21,93,1,2,2
+121,deactivation,22,99,1,5,5
+121,deactivation,23,45,1,11,11
+121,deactivation,24,59,1,1,1
+121,deactivation,25,169,1,2,2
+121,deactivation,26,77,1,9,9
+121,deactivation,27,58,1,3,3
+121,deactivation,28,26 35,2,1,1
+121,deactivation,29,52,1,3,3
+121,deactivation,30,170,1,1,1
+122,deactivation,0,16 26 27 29 33 34 35 38 40 42 44 45 47 48 49 50 173 175,18,2,2
+122,deactivation,1,161,1,1,1
+123,activation,0,16 22 26 27 29 30 33 35 38 39 40 42 45 49 55,15,2,2
+129,activation,0,16 27 30 33 34 38 44 48 49,9,3,3
+131,deactivation,0,16 22 26 27 30 33 34 35 38 39 40 49,12,4,4
+134,activation,0,16 34 42 49,4,10,10
+134,deactivation,0,30,1,2,2
+134,deactivation,1,26,1,2,2
+134,deactivation,2,49,1,2,2
+134,deactivation,3,33,1,2,2
+134,deactivation,4,35,1,1,1
+135,activation,0,29 42 44 49 50,5,15,15
+135,deactivation,0,44,1,5,5
+135,deactivation,1,26,1,2,2
+135,deactivation,2,40 45,2,2,2
+135,deactivation,3,16 173,2,4,4
+135,deactivation,4,30 50,2,2,2
+137,activation,0,16 33 34 42 49,5,12,12
+137,deactivation,0,49 175,2,1,1
+137,deactivation,1,16 169 173,3,1,1
+137,deactivation,2,17,1,1,1
+137,deactivation,3,38,1,2,2
+137,deactivation,4,27,1,1,1
+137,deactivation,5,58,1,1,1
+137,deactivation,6,170,1,1,1
+140,activation,0,16 26 27 30 33 34 35 38 40 43 44 45 49,13,4,4
+143,activation,0,16 27 30 33 34 40 45 49 55,9,9,9
+143,deactivation,0,49,1,1,1
+143,deactivation,1,16,1,1,1
+143,deactivation,2,34 37 44 90,4,1,1
+143,deactivation,3,33 51,2,1,1
+144,activation,0,16 33 35 38 49 55,6,9,9
+144,deactivation,0,40,1,1,1
+144,deactivation,1,27,1,2,2
+144,deactivation,2,137 169,2,1,1
+144,deactivation,3,38,1,1,1
+144,deactivation,4,44,1,1,1
+144,deactivation,5,33,1,1,1
+147,activation,0,16 49,2,73,73
+147,deactivation,0,27,1,4,4
+147,deactivation,1,30 55,2,1,1
+147,deactivation,2,49,1,10,10
+147,deactivation,3,16,1,2,2
+147,deactivation,4,26,1,10,10
+147,deactivation,5,169,1,4,4
+147,deactivation,6,33,1,9,9
+147,deactivation,7,48,1,3,3
+147,deactivation,8,170,1,3,3
+147,deactivation,9,44,1,3,3
+147,deactivation,10,28,1,1,1
+147,deactivation,11,35,1,1,1
+149,activation,0,16 49,2,201,201
+149,deactivation,0,169,1,6,6
+149,deactivation,1,49,1,26,26
+149,deactivation,2,48,1,9,9
+149,deactivation,3,170,1,5,5
+149,deactivation,4,16,1,21,21
+149,deactivation,5,35,1,6,6
+149,deactivation,6,34,1,4,4
+149,deactivation,7,27,1,4,4
+149,deactivation,8,51,1,1,1
+149,deactivation,9,22,1,2,2
+149,deactivation,10,26,1,11,11
+149,deactivation,11,30,1,2,2
+149,deactivation,12,39,1,3,3
+149,deactivation,13,44,1,5,5
+149,deactivation,14,37,1,2,2
+149,deactivation,15,38,1,6,6
+149,deactivation,16,33,1,17,17
+149,deactivation,17,29,1,2,2
+149,deactivation,18,99,1,2,2
+149,deactivation,19,85,1,1,1
+149,deactivation,20,101,1,1,1
+149,deactivation,21,55 63,2,1,1
+149,deactivation,22,45,1,1,1
+151,activation,0,16 26 27 30 33 35 38 39 40 45 49 55,12,2,2
+152,activation,0,16 27 29 33 35 49,6,6,6
+152,deactivation,0,22 27,2,1,1
+152,deactivation,1,16 64,2,1,1
+152,deactivation,2,30,1,1,1
+154,activation,0,16 26 35 38 49 55,6,26,26
+154,deactivation,0,29,1,1,1
+154,deactivation,1,40,1,2,2
+154,deactivation,2,34,1,1,1
+154,deactivation,3,49,1,2,2
+154,deactivation,4,51,1,2,2
+154,deactivation,5,35,1,1,1
+154,deactivation,6,33,1,4,4
+154,deactivation,7,16,1,4,4
+155,activation,0,16 30 40 45 49 55,6,15,15
+155,deactivation,0,16,1,3,3
+155,deactivation,1,27,1,2,2
+155,deactivation,2,30 36,2,1,1
+158,activation,0,16 27 33 49,4,21,21
+158,deactivation,0,40,1,2,2
+158,deactivation,1,26,1,3,3
+158,deactivation,2,51,1,1,1
+158,deactivation,3,33,1,5,5
+158,deactivation,4,35,1,1,1
+158,deactivation,5,82,1,1,1
+158,deactivation,6,48 49,2,1,1
+159,activation,0,16 26 33 35 40 45 49,7,15,15
+159,deactivation,0,44,1,1,1
+159,deactivation,1,16,1,5,5
+159,deactivation,2,50,1,4,4
+159,deactivation,3,26 33 35,3,1,1
+161,activation,0,16 27 30 33 38 43 49,7,15,15
+161,deactivation,0,16,1,4,4
+161,deactivation,1,66,1,1,1
+161,deactivation,2,37,1,1,1
+161,deactivation,3,33,1,3,3
+161,deactivation,4,129,1,1,1
+161,deactivation,5,175,1,1,1
+166,activation,0,16 26 27 40 49 55,6,4,4
+168,deactivation,0,49,1,53,53
+169,activation,0,16 49,2,1845,1845
+169,activation,1,26 27 30 33 34 35 37 38 39 40 44 45 49 51 52 55 82 90 121,19,1,1
+169,deactivation,0,100,1,4,4
+169,deactivation,1,16,1,263,263
+169,deactivation,2,29,1,33,33
+169,deactivation,3,37,1,105,105
+169,deactivation,4,34,1,75,75
+169,deactivation,5,52,1,7,7
+169,deactivation,6,53,1,7,7
+169,deactivation,7,44,1,91,91
+169,deactivation,8,35,1,39,39
+169,deactivation,9,33,1,250,250
+169,deactivation,10,55,1,90,90
+169,deactivation,11,87,1,9,9
+169,deactivation,12,66,1,1,1
+169,deactivation,13,77,1,7,7
+169,deactivation,14,17,1,8,8
+169,deactivation,15,45,1,8,8
+169,deactivation,16,22,1,32,32
+169,deactivation,17,27,1,80,80
+169,deactivation,18,26,1,56,56
+169,deactivation,19,51,1,9,9
+169,deactivation,20,39,1,15,15
+169,deactivation,21,38,1,103,103
+169,deactivation,22,114,1,7,7
+169,deactivation,23,40,1,38,38
+169,deactivation,24,90,1,9,9
+169,deactivation,25,28,1,6,6
+169,deactivation,26,105,1,1,1
+169,deactivation,27,118,1,1,1
+169,deactivation,28,149,1,2,2
+169,deactivation,29,42,1,7,7
+169,deactivation,30,58,1,6,6
+169,deactivation,31,20,1,1,1
+169,deactivation,32,43,1,8,8
+169,deactivation,33,50,1,8,8
+169,deactivation,34,99,1,6,6
+169,deactivation,35,147,1,3,3
+169,deactivation,36,30,1,6,6
+169,deactivation,37,101,1,3,3
+169,deactivation,38,67,1,1,1
+169,deactivation,39,59,1,3,3
+169,deactivation,40,47,1,6,6
+169,deactivation,41,54,1,4,4
+169,deactivation,42,69,1,2,2
+169,deactivation,43,70,1,1,1
+169,deactivation,44,64,1,1,1
+169,deactivation,45,32,1,2,2
+169,deactivation,46,68,1,1,1
+169,deactivation,47,48,1,78,78
+169,deactivation,48,88,1,2,2
+169,deactivation,49,49,1,67,67
+170,activation,0,16 49,2,1849,1849
+170,activation,1,22 26 27 28 30 33 35 37 38 39 40 45 51 55,14,11,11
+170,deactivation,0,33,1,227,227
+170,deactivation,1,49,1,256,256
+170,deactivation,2,34,1,89,89
+170,deactivation,3,40,1,82,82
+170,deactivation,4,44,1,59,59
+170,deactivation,5,38,1,129,129
+170,deactivation,6,52,1,20,20
+170,deactivation,7,118,1,4,4
+170,deactivation,8,55,1,89,89
+170,deactivation,9,48,1,92,92
+170,deactivation,10,39,1,39,39
+170,deactivation,11,42,1,9,9
+170,deactivation,12,43,1,29,29
+170,deactivation,13,35,1,54,54
+170,deactivation,14,26,1,28,28
+170,deactivation,15,53,1,8,8
+170,deactivation,16,54,1,3,3
+170,deactivation,17,51,1,12,12
+170,deactivation,18,21,1,3,3
+170,deactivation,19,27,1,48,48
+170,deactivation,20,37,1,63,63
+170,deactivation,21,29,1,18,18
+170,deactivation,22,47,1,2,2
+170,deactivation,23,22,1,14,14
+170,deactivation,24,90,1,9,9
+170,deactivation,25,45,1,4,4
+170,deactivation,26,77,1,2,2
+170,deactivation,27,50,1,9,9
+170,deactivation,28,36,1,1,1
+170,deactivation,29,16 99,2,1,1
+170,deactivation,30,16 64,2,2,2
+170,deactivation,31,100,1,2,2
+170,deactivation,32,87,1,1,1
+170,deactivation,33,68,1,1,1
+170,deactivation,34,16 76,2,1,1
+170,deactivation,35,58,1,1,1
+170,deactivation,36,16 85,2,2,2
+170,deactivation,37,173,1,1,1
+170,deactivation,38,28,1,1,1
+170,deactivation,39,16 17,2,1,1
+170,deactivation,40,67,1,2,2
+170,deactivation,41,149,1,1,1
+170,deactivation,42,95,1,1,1
+170,deactivation,43,154,1,1,1
+170,deactivation,44,101,1,1,1
+170,deactivation,45,16,1,66,66
+172,deactivation,0,16,1,199,199
+172,deactivation,1,27 29 30 34 44,5,165,165
+173,activation,0,16 49,2,720,720
+173,activation,1,21 27 29 30 33 34 37 43 44 48 50,11,2,2
+173,deactivation,0,42,1,55,55
+173,deactivation,1,51,1,39,39
+173,deactivation,2,45,1,20,20
+173,deactivation,3,26,1,58,58
+173,deactivation,4,30,1,23,23
+173,deactivation,5,34,1,10,10
+173,deactivation,6,35,1,26,26
+173,deactivation,7,43,1,8,8
+173,deactivation,8,33,1,65,65
+173,deactivation,9,21,1,3,3
+173,deactivation,10,27,1,11,11
+173,deactivation,11,50,1,91,91
+173,deactivation,12,29,1,34,34
+173,deactivation,13,40,1,15,15
+173,deactivation,14,44,1,43,43
+173,deactivation,15,38,1,12,12
+173,deactivation,16,55,1,12,12
+173,deactivation,17,48,1,23,23
+173,deactivation,18,104,1,1,1
+173,deactivation,19,59,1,1,1
+173,deactivation,20,37,1,5,5
+173,deactivation,21,39,1,1,1
+173,deactivation,22,16,1,1,1
+173,deactivation,23,169,1,2,2
+173,deactivation,24,36,1,1,1
+173,deactivation,25,161,1,1,1
+173,deactivation,26,23,1,2,2
+174,activation,0,16 26 27 33 35 38 49 55,8,7,7
+174,deactivation,0,36,1,2,2
+174,deactivation,1,35,1,3,3
+174,deactivation,2,86,1,2,2
+174,deactivation,3,37,1,1,1
+175,activation,0,16 49,2,635,635
+175,activation,1,27 30 33 34 37 44,6,18,18
+175,deactivation,0,40,1,105,105
+175,deactivation,1,44,1,35,35
+175,deactivation,2,34,1,72,72
+175,deactivation,3,50,1,74,74
+175,deactivation,4,38,1,23,23
+175,deactivation,5,16,1,13,13
+175,deactivation,6,33,1,53,53
+175,deactivation,7,21,1,11,11
+175,deactivation,8,42,1,48,48
+175,deactivation,9,51,1,8,8
+175,deactivation,10,55,1,12,12
+175,deactivation,11,26,1,23,23
+175,deactivation,12,30,1,19,19
+175,deactivation,13,66,1,1,1
+175,deactivation,14,195,1,1,1
+175,deactivation,15,45,1,5,5
+175,deactivation,16,27,1,8,8
+175,deactivation,17,43,1,3,3
+175,deactivation,18,37,1,6,6
+175,deactivation,19,48,1,17,17
+175,deactivation,20,49,1,2,2
+175,deactivation,21,71,1,2,2
+175,deactivation,22,35,1,3,3
+175,deactivation,23,22,1,1,1
+175,deactivation,24,29,1,6,6
+175,deactivation,25,134,1,1,1
+175,deactivation,26,39 47,2,1,1
+175,deactivation,27,86,1,1,1
+176,activation,0,16 30 34 38 42 50,6,7,7
+176,deactivation,0,44,1,5,5
+176,deactivation,1,30,1,1,1
+176,deactivation,2,37,1,2,2
+176,deactivation,3,55,1,1,1
+176,deactivation,4,26 40,2,1,1
+177,activation,0,16 26 27 29 30 33 34 35 38 40 44 49 55,13,3,3
+177,deactivation,0,33,1,5,5
+178,activation,0,16 35 38 43 49,5,9,9
+178,deactivation,0,35,1,4,4
+178,deactivation,1,38,1,1,1
+178,deactivation,2,34 51,2,4,4
+178,deactivation,3,29,1,7,7
+179,activation,0,16 26 33 38 40 42 45 49 51 55,10,5,5
+179,deactivation,0,30 42 49,3,3,3
+179,deactivation,1,55,1,1,1
+179,deactivation,2,26 40,2,5,5
+187,activation,0,26 27 29 30 33 34 35 38,8,8,8
+187,deactivation,0,35 43,2,4,4
+187,deactivation,1,39,1,2,2
+187,deactivation,2,40,1,2,2
+187,deactivation,3,49,1,1,1
+191,activation,0,16 21 26 27 29 33 34 38 40 43 44 49 60 173 175,15,2,2
+196,deactivation,0,51,1,3,3

@@ -1,0 +1,112 @@
+[
+  {
+    "seed": 8675309,
+    "shifts": {
+      "SM/self/location": 47499,
+      "SM/touch/hit": 24555,
+      "SM/visual/0": 21950,
+      "SM/visual/2": 52780,
+      "SM/visual/open": 23487,
+      "agent/state/0": 40553,
+      "agent/state/1": 30504,
+      "agent/state/10": 58756,
+      "agent/state/11": 55168,
+      "agent/state/2": 9798,
+      "agent/state/3": 32120,
+      "agent/state/4": 21769,
+      "agent/state/5": 35409,
+      "agent/state/6": 30932,
+      "agent/state/7": 42317,
+      "agent/state/8": 32591,
+      "agent/state/9": 58639
+    }
+  },
+  {
+    "seed": 8675310,
+    "shifts": {
+      "SM/self/location": 35571,
+      "SM/touch/hit": 40014,
+      "SM/visual/0": 5792,
+      "SM/visual/2": 51315,
+      "SM/visual/open": 50938,
+      "agent/state/0": 11476,
+      "agent/state/1": 59561,
+      "agent/state/10": 17699,
+      "agent/state/11": 50886,
+      "agent/state/2": 38012,
+      "agent/state/3": 56427,
+      "agent/state/4": 23284,
+      "agent/state/5": 2369,
+      "agent/state/6": 52192,
+      "agent/state/7": 16553,
+      "agent/state/8": 32607,
+      "agent/state/9": 37243
+    }
+  },
+  {
+    "seed": 8675311,
+    "shifts": {
+      "SM/self/location": 53036,
+      "SM/touch/hit": 27314,
+      "SM/visual/0": 35531,
+      "SM/visual/2": 36031,
+      "SM/visual/open": 47431,
+      "agent/state/0": 36184,
+      "agent/state/1": 45747,
+      "agent/state/10": 15094,
+      "agent/state/11": 47220,
+      "agent/state/2": 9526,
+      "agent/state/3": 12594,
+      "agent/state/4": 60035,
+      "agent/state/5": 38793,
+      "agent/state/6": 6881,
+      "agent/state/7": 21843,
+      "agent/state/8": 22522,
+      "agent/state/9": 63103
+    }
+  },
+  {
+    "seed": 8675312,
+    "shifts": {
+      "SM/self/location": 21368,
+      "SM/touch/hit": 60813,
+      "SM/visual/0": 16436,
+      "SM/visual/2": 30518,
+      "SM/visual/open": 64738,
+      "agent/state/0": 64010,
+      "agent/state/1": 33150,
+      "agent/state/10": 58143,
+      "agent/state/11": 20819,
+      "agent/state/2": 23645,
+      "agent/state/3": 47787,
+      "agent/state/4": 39332,
+      "agent/state/5": 33080,
+      "agent/state/6": 15718,
+      "agent/state/7": 19862,
+      "agent/state/8": 16983,
+      "agent/state/9": 20788
+    }
+  },
+  {
+    "seed": 8675313,
+    "shifts": {
+      "SM/self/location": 44085,
+      "SM/touch/hit": 51821,
+      "SM/visual/0": 3020,
+      "SM/visual/2": 4186,
+      "SM/visual/open": 22908,
+      "agent/state/0": 52111,
+      "agent/state/1": 35104,
+      "agent/state/10": 51465,
+      "agent/state/11": 48218,
+      "agent/state/2": 31103,
+      "agent/state/3": 17378,
+      "agent/state/4": 58222,
+      "agent/state/5": 2593,
+      "agent/state/6": 9644,
+      "agent/state/7": 18971,
+      "agent/state/8": 46848,
+      "agent/state/9": 7159
+    }
+  }
+]

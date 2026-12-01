@@ -1,0 +1,257 @@
+[
+  {
+    "t": 151504,
+    "id": 16,
+    "core": [
+      33,
+      44,
+      48,
+      55
+    ],
+    "support": 1429,
+    "member_times": [
+      151500,
+      151496,
+      151472,
+      151498
+    ],
+    "identity": {
+      "id": 16,
+      "label": [
+        "SM",
+        "self",
+        "location"
+      ],
+      "signature": [
+        [
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          true,
+          false
+        ],
+        [
+          true,
+          true,
+          false,
+          true
+        ],
+        [
+          false,
+          false,
+          true,
+          false
+        ]
+      ],
+      "rules": {
+        "v0<v1": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "v0>v1": [
+          false,
+          false,
+          true,
+          false
+        ],
+        "v0=v1": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "v0!=v1": [
+          false,
+          false,
+          true,
+          false
+        ]
+      }
+    }
+  },
+  {
+    "t": 151506,
+    "id": 33,
+    "core": [
+      16,
+      49
+    ],
+    "support": 8045,
+    "member_times": [
+      151504,
+      151492
+    ],
+    "identity": {
+      "id": 33,
+      "label": [
+        "agent",
+        "state",
+        "3"
+      ],
+      "signature": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "rules": {
+        "v0<v1": false,
+        "v0>v1": false,
+        "v0=v1": true,
+        "v0!=v1": false
+      }
+    }
+  },
+  {
+    "t": 151510,
+    "id": 44,
+    "core": [
+      16,
+      33,
+      49
+    ],
+    "support": 1745,
+    "member_times": [
+      151504,
+      151506,
+      151508
+    ],
+    "identity": {
+      "id": 44,
+      "label": [
+        "agent",
+        "state",
+        "8"
+      ],
+      "signature": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "rules": {
+        "v0<v1": false,
+        "v0>v1": false,
+        "v0=v1": true,
+        "v0!=v1": false
+      }
+    }
+  },
+  {
+    "t": 151518,
+    "id": 29,
+    "core": [
+      27,
+      34,
+      44
+    ],
+    "support": 616,
+    "member_times": [
+      151498,
+      151496,
+      151510
+    ],
+    "identity": {
+      "id": 29,
+      "label": [
+        "agent",
+        "state",
+        "10"
+      ],
+      "signature": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "rules": {
+        "v0<v1": false,
+        "v0>v1": false,
+        "v0=v1": true,
+        "v0!=v1": false
+      }
+    }
+  },
+  {
+    "t": 151521,
+    "id": 16,
+    "core": [
+      29,
+      33,
+      44
+    ],
+    "support": 482,
+    "member_times": [
+      151518,
+      151518,
+      151510
+    ],
+    "identity": {
+      "id": 16,
+      "label": [
+        "SM",
+        "self",
+        "location"
+      ],
+      "signature": [
+        [
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          true,
+          false
+        ],
+        [
+          true,
+          true,
+          false,
+          true
+        ],
+        [
+          false,
+          false,
+          true,
+          false
+        ]
+      ],
+      "rules": {
+        "v0<v1": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "v0>v1": [
+          false,
+          false,
+          true,
+          false
+        ],
+        "v0=v1": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "v0!=v1": [
+          false,
+          false,
+          true,
+          false
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "scope": "software smoke/regression tests only",
+  "synthetic_regression_passed": true,
+  "runs": [
+    {
+      "run": "run_01",
+      "frames": 300,
+      "events": 680,
+      "semantic_events": 592,
+      "pattern_updates": 592,
+      "identity_count": 119,
+      "pattern_count": 38,
+      "support_subset_violations": 0,
+      "verified": true,
+      "final_state_available": true
+    },
+    {
+      "run": "run_01",
+      "frames": 1800,
+      "events": 4263,
+      "semantic_events": 4175,
+      "pattern_updates": 4175,
+      "identity_count": 164,
+      "pattern_count": 67,
+      "support_subset_violations": 0,
+      "verified": true,
+      "final_state_available": true
+    }
+  ],
+  "exact_replay_300_steps": true,
+  "shift_replay_300_steps": true,
+  "windows_gui_tested": false,
+  "full_216000_step_run_tested": false,
+  "exact_replay_1800_steps": true,
+  "context_timestamps_verified_1800_steps": true,
+  "compact_export_tested": true
+}

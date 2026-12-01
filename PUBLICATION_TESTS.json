@@ -1,0 +1,21 @@
+{
+  "reference_recording_analysis": "PASS",
+  "reference_simulation_source_hashes": "all match recorded hashes",
+  "reference_delta_reconstruction": "PASS",
+  "reference_support_violations": 0,
+  "reference_signature_mismatches": 0,
+  "reference_frames": 216000,
+  "software_smoke_1800_steps": "PASS",
+  "smoke_raw_field_verification": "PASS",
+  "smoke_analysis": "PASS",
+  "repaired_branch_regression_tests": "PASS",
+  "windows_gui_tested_here": false,
+  "windows_bat_tested_here": false,
+  "new_full_simulation_performed": false,
+  "focused_revision_full_offline_analysis": "PASS",
+  "cyclic_reference_json_byte_exact": true,
+  "reference_comparison_matching_fields": 1376,
+  "reference_comparison_total_fields": 1376,
+  "reference_summary_and_heldout_byte_exact": true,
+  "analysis_wrapper_report_generated": true
+}

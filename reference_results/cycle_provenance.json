@@ -1,0 +1,23 @@
+{
+  "recording_archive_sha256": "874237979647dc9d707ef937026496649ca3af666496485ef334a4bbbd1b1dc4",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "dependencies": {
+    "numpy": "2.3.5",
+    "networkx": "3.6.1",
+    "matplotlib": "3.10.8"
+  },
+  "code_sha256": {
+    "analysis/analyze_cycles.py": "edcb3f8cff4b4b6b277dc62df069337163ae11f71cf58de80a99539260996150",
+    "analysis/cycle_sensitivity.py": "95f74ecc854557448e09170102b721545a27975f5c4629589ac2cbb56f64b026",
+    "analysis/plot_cycles.py": "6a5fabe94a0291fe15c67a26668f9c3ed466a55951d5ec69b43a3049b47d69b5",
+    "analysis/plot_examples.py": "c1f55722639ec0f0aa7651aad71ad801afba17d413d41b3386106a46c1012c0f",
+    "analyze_paper.py": "e9c360dae07569d20bb2e9346a143b3e9af9e7cf1a780196197f36aab7b83d9a"
+  },
+  "result_json_sha256": {
+    "cycle_example.json": "20f310a0e1b0c557576aa615a4673d4f74bf2fd4f8d2599dca7018cccf66edfe",
+    "cycle_sensitivity.json": "bf685b386cf8f8433022f6d961e8784a97837a12079b7b41871f517e6ca8d9d2",
+    "cycles.json": "25e7ec2c63aadcc56b0fd5b25d034d57ff0e3e9797e0974ed6efd417cdcce13f"
+  },
+  "verified": "All three JSON results reproduced byte-for-byte from the original full recording with the packaged cycle CLI. No new simulation."
+}

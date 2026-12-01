@@ -1,0 +1,79 @@
+{
+  "selection": "Illustrative retrospective examples: most repeated strict orders (size >=4), largest total exclusive positive counts among targets with >=2 branches, earliest longest greedy observed chain; ties resolved lexicographically.",
+  "orders": [
+    {
+      "target": 27,
+      "core": "26 33 34 38 39 49",
+      "order": "34 33 39 38 49 26",
+      "positive": 12,
+      "eligible_occurrences": 153,
+      "positive_rate": 0.0784313725490196
+    },
+    {
+      "target": 27,
+      "core": "26 33 34 38 39 49",
+      "order": "34 33 39 26 49 38",
+      "positive": 11,
+      "eligible_occurrences": 80,
+      "positive_rate": 0.1375
+    }
+  ],
+  "alternatives": [
+    {
+      "target": 38,
+      "core": "16 49",
+      "training_support": 7766,
+      "positive_matches": 3750,
+      "exclusive_positive_matches": 1893
+    },
+    {
+      "target": 38,
+      "core": "39 44",
+      "training_support": 913,
+      "positive_matches": 1597,
+      "exclusive_positive_matches": 13
+    }
+  ],
+  "chain": [
+    {
+      "start_step": 151500,
+      "depth": 1,
+      "event_step": 151504,
+      "target": 16,
+      "core": "42 44 48",
+      "context_step": 151500
+    },
+    {
+      "start_step": 151500,
+      "depth": 2,
+      "event_step": 151506,
+      "target": 33,
+      "core": "16 49",
+      "context_step": 151506
+    },
+    {
+      "start_step": 151500,
+      "depth": 3,
+      "event_step": 151510,
+      "target": 44,
+      "core": "16 33 49",
+      "context_step": 151510
+    },
+    {
+      "start_step": 151500,
+      "depth": 4,
+      "event_step": 151512,
+      "target": 38,
+      "core": "39 44",
+      "context_step": 151512
+    },
+    {
+      "start_step": 151500,
+      "depth": 5,
+      "event_step": 151519,
+      "target": 49,
+      "core": "26 38",
+      "context_step": 151519
+    }
+  ]
+}

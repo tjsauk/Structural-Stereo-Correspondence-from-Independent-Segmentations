@@ -1,0 +1,29 @@
+{
+  "frames": 216000,
+  "semantic_events": 523787,
+  "updates": 523787,
+  "support_references": 479381,
+  "support_violations": 0,
+  "final_delta_match": true,
+  "signature_checks": 2389433,
+  "signature_mismatches": 0,
+  "raw_fields_available": false,
+  "raw_fields_verified": false,
+  "final_diagnostics": {
+    "deactivation_onset_missing_count": 2461,
+    "deactivation_skipped_count": 44357,
+    "empty_timing_count": 0,
+    "tie_assign_count": 192607,
+    "tie_merge_count": 259,
+    "tie_new_count": 447,
+    "tie_noop_count": 0,
+    "tie_resolved_count": 193313
+  },
+  "source_hash_match": {
+    "experiment.py": true,
+    "simulation.py": true,
+    "memory_functions.py": true,
+    "Long_term_memory_functionsv9.py": true,
+    "koti pohjakuva.dxf": true
+  }
+}

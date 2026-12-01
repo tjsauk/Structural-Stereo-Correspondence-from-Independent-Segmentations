@@ -1,0 +1,23 @@
+{
+  "recording_archive": "experiment_20261130_072130_ANALYSIS.zip",
+  "recording_archive_bytes": 577390712,
+  "recording_archive_sha256": "874237979647dc9d707ef937026496649ca3af666496485ef334a4bbbd1b1dc4",
+  "recording_source_sha256": {
+    "experiment.py": "912b55ee2b452936f4efe4877ba5c2a9617f74b8b512b9bf9105fd5f9f6155d6",
+    "simulation.py": "594e032b9e35ec69400d9ee8f5a369f9a5977593462fd41fe06eab774e481871",
+    "memory_functions.py": "2a0ffcd06857a94bcae0bf2d0e633c5dfc14869572f412c78291c1721b6f69bd",
+    "Long_term_memory_functionsv9.py": "c4c247b38eef74ecda4b04b1ef4d860f32b67419a024e009910fc28cfdd0f5f0",
+    "koti pohjakuva.dxf": "626bc80258ca6e6a78947077a6f03e00c59e1d57007f34c00a3bd053aea1ad8c"
+  },
+  "analysis_source_sha256": "224bcf91b41cd7fc816274cfd72fc1852a856d5b4ef5893f5a90cd988c6f00b2",
+  "analysis_python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "analysis_platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "analysis_dependencies": {
+    "numpy": "2.3.5",
+    "matplotlib": "3.10.8",
+    "scipy": "1.17.0",
+    "ezdxf": "1.4.4"
+  },
+  "raw_reference_recording_included": false,
+  "note": "Computed from the existing supplied corrected v2 recording; no new full-length simulation. Reference results are generated outputs, not analysis inputs."
+}

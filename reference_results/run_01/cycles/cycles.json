@@ -1,0 +1,664 @@
+{
+  "first_cycle": [
+    58,
+    [
+      [
+        43,
+        49
+      ],
+      [
+        49,
+        43
+      ]
+    ]
+  ],
+  "results": [
+    {
+      "seconds": 10.0,
+      "cores": 27,
+      "edges": 250,
+      "cyclic_nodes": 10,
+      "reciprocal_pairs": 13,
+      "observed_pairs": 13,
+      "pair_instances": 4560,
+      "anchors": 214,
+      "start_anchors": 139,
+      "loop_anchors": 55,
+      "fixed_match": 55,
+      "fixed_loops": 8,
+      "lengths": {
+        "2": 34,
+        "3": 9,
+        "4": 12
+      },
+      "examples": [
+        [
+          [
+            151805,
+            48
+          ],
+          [
+            151806,
+            16
+          ],
+          [
+            151813,
+            48
+          ]
+        ],
+        [
+          [
+            155105,
+            49
+          ],
+          [
+            155111,
+            45
+          ],
+          [
+            155115,
+            49
+          ]
+        ]
+      ]
+    },
+    {
+      "seconds": 30.0,
+      "cores": 41,
+      "edges": 298,
+      "cyclic_nodes": 9,
+      "reciprocal_pairs": 10,
+      "observed_pairs": 10,
+      "pair_instances": 21168,
+      "anchors": 214,
+      "start_anchors": 214,
+      "loop_anchors": 181,
+      "fixed_match": 155,
+      "fixed_loops": 52,
+      "lengths": {
+        "2": 100,
+        "3": 17,
+        "4": 64
+      },
+      "examples": [
+        [
+          [
+            151804,
+            33
+          ],
+          [
+            151806,
+            16
+          ],
+          [
+            151809,
+            33
+          ]
+        ],
+        [
+          [
+            152108,
+            49
+          ],
+          [
+            152114,
+            27
+          ],
+          [
+            152118,
+            49
+          ]
+        ]
+      ]
+    },
+    {
+      "seconds": 60.0,
+      "cores": 56,
+      "edges": 398,
+      "cyclic_nodes": 23,
+      "reciprocal_pairs": 25,
+      "observed_pairs": 19,
+      "pair_instances": 27207,
+      "anchors": 214,
+      "start_anchors": 214,
+      "loop_anchors": 188,
+      "fixed_match": 174,
+      "fixed_loops": 53,
+      "lengths": {
+        "2": 98,
+        "4": 87,
+        "3": 3
+      },
+      "examples": [
+        [
+          [
+            151802,
+            49
+          ],
+          [
+            151803,
+            38
+          ],
+          [
+            151811,
+            49
+          ]
+        ],
+        [
+          [
+            152108,
+            49
+          ],
+          [
+            152109,
+            38
+          ],
+          [
+            152118,
+            49
+          ]
+        ]
+      ]
+    },
+    {
+      "seconds": 120.0,
+      "cores": 80,
+      "edges": 517,
+      "cyclic_nodes": 28,
+      "reciprocal_pairs": 32,
+      "observed_pairs": 13,
+      "pair_instances": 34565,
+      "anchors": 214,
+      "start_anchors": 214,
+      "loop_anchors": 204,
+      "fixed_match": 185,
+      "fixed_loops": 61,
+      "lengths": {
+        "4": 107,
+        "2": 97
+      },
+      "examples": [
+        [
+          [
+            151801,
+            33
+          ],
+          [
+            151802,
+            49
+          ],
+          [
+            151803,
+            38
+          ],
+          [
+            151806,
+            16
+          ],
+          [
+            151809,
+            33
+          ]
+        ],
+        [
+          [
+            152108,
+            49
+          ],
+          [
+            152114,
+            27
+          ],
+          [
+            152118,
+            49
+          ]
+        ]
+      ]
+    },
+    {
+      "seconds": 300.0,
+      "cores": 103,
+      "edges": 601,
+      "cyclic_nodes": 28,
+      "reciprocal_pairs": 67,
+      "observed_pairs": 52,
+      "pair_instances": 40976,
+      "anchors": 214,
+      "start_anchors": 214,
+      "loop_anchors": 205,
+      "fixed_match": 188,
+      "fixed_loops": 79,
+      "lengths": {
+        "2": 91,
+        "4": 110,
+        "3": 4
+      },
+      "examples": [
+        [
+          [
+            151504,
+            16
+          ],
+          [
+            151506,
+            26
+          ],
+          [
+            151521,
+            16
+          ]
+        ],
+        [
+          [
+            151801,
+            33
+          ],
+          [
+            151802,
+            49
+          ],
+          [
+            151804,
+            33
+          ]
+        ]
+      ]
+    },
+    {
+      "seconds": 720.0,
+      "cores": 121,
+      "edges": 677,
+      "cyclic_nodes": 25,
+      "reciprocal_pairs": 55,
+      "observed_pairs": 55,
+      "pair_instances": 46510,
+      "anchors": 214,
+      "start_anchors": 214,
+      "loop_anchors": 206,
+      "fixed_match": 191,
+      "fixed_loops": 85,
+      "lengths": {
+        "2": 82,
+        "4": 115,
+        "3": 9
+      },
+      "examples": [
+        [
+          [
+            151504,
+            16
+          ],
+          [
+            151506,
+            26
+          ],
+          [
+            151521,
+            16
+          ]
+        ],
+        [
+          [
+            151801,
+            33
+          ],
+          [
+            151802,
+            49
+          ],
+          [
+            151804,
+            33
+          ]
+        ]
+      ]
+    },
+    {
+      "seconds": 1440.0,
+      "cores": 143,
+      "edges": 703,
+      "cyclic_nodes": 25,
+      "reciprocal_pairs": 47,
+      "observed_pairs": 42,
+      "pair_instances": 51401,
+      "anchors": 214,
+      "start_anchors": 214,
+      "loop_anchors": 209,
+      "fixed_match": 196,
+      "fixed_loops": 98,
+      "lengths": {
+        "3": 53,
+        "2": 61,
+        "4": 95
+      },
+      "examples": [
+        [
+          [
+            151504,
+            16
+          ],
+          [
+            151506,
+            26
+          ],
+          [
+            151518,
+            33
+          ],
+          [
+            151521,
+            16
+          ]
+        ],
+        [
+          [
+            151801,
+            33
+          ],
+          [
+            151802,
+            49
+          ],
+          [
+            151804,
+            33
+          ]
+        ]
+      ]
+    },
+    {
+      "seconds": 2160.0,
+      "cores": 154,
+      "edges": 700,
+      "cyclic_nodes": 20,
+      "reciprocal_pairs": 36,
+      "observed_pairs": 36,
+      "pair_instances": 73859,
+      "anchors": 214,
+      "start_anchors": 214,
+      "loop_anchors": 212,
+      "fixed_match": 199,
+      "fixed_loops": 112,
+      "lengths": {
+        "2": 50,
+        "3": 44,
+        "4": 118
+      },
+      "examples": [
+        [
+          [
+            151504,
+            16
+          ],
+          [
+            151510,
+            44
+          ],
+          [
+            151521,
+            16
+          ]
+        ],
+        [
+          [
+            151801,
+            33
+          ],
+          [
+            151802,
+            49
+          ],
+          [
+            151803,
+            38
+          ],
+          [
+            151804,
+            33
+          ]
+        ]
+      ]
+    },
+    {
+      "seconds": 2880.0,
+      "cores": 170,
+      "edges": 808,
+      "cyclic_nodes": 26,
+      "reciprocal_pairs": 73,
+      "observed_pairs": 68,
+      "pair_instances": 70554,
+      "anchors": 214,
+      "start_anchors": 214,
+      "loop_anchors": 212,
+      "fixed_match": 202,
+      "fixed_loops": 113,
+      "lengths": {
+        "2": 45,
+        "3": 40,
+        "4": 127
+      },
+      "examples": [
+        [
+          [
+            151504,
+            16
+          ],
+          [
+            151510,
+            44
+          ],
+          [
+            151521,
+            16
+          ]
+        ],
+        [
+          [
+            151801,
+            33
+          ],
+          [
+            151802,
+            49
+          ],
+          [
+            151803,
+            38
+          ],
+          [
+            151804,
+            33
+          ]
+        ]
+      ]
+    },
+    {
+      "seconds": 3600.0,
+      "cores": 187,
+      "edges": 857,
+      "cyclic_nodes": 32,
+      "reciprocal_pairs": 70,
+      "observed_pairs": 66,
+      "pair_instances": 69816,
+      "anchors": 214,
+      "start_anchors": 214,
+      "loop_anchors": 214,
+      "fixed_match": 201,
+      "fixed_loops": 118,
+      "lengths": {
+        "4": 128,
+        "3": 51,
+        "2": 35
+      },
+      "examples": [
+        [
+          [
+            151504,
+            16
+          ],
+          [
+            151506,
+            33
+          ],
+          [
+            151510,
+            44
+          ],
+          [
+            151518,
+            29
+          ],
+          [
+            151521,
+            16
+          ]
+        ],
+        [
+          [
+            151801,
+            33
+          ],
+          [
+            151802,
+            49
+          ],
+          [
+            151803,
+            38
+          ],
+          [
+            151804,
+            33
+          ]
+        ]
+      ]
+    },
+    {
+      "seconds": 4320.0,
+      "cores": 198,
+      "edges": 898,
+      "cyclic_nodes": 36,
+      "reciprocal_pairs": 81,
+      "observed_pairs": 65,
+      "pair_instances": 73558,
+      "anchors": 214,
+      "start_anchors": 214,
+      "loop_anchors": 214,
+      "fixed_match": 201,
+      "fixed_loops": 123,
+      "lengths": {
+        "4": 131,
+        "3": 51,
+        "2": 32
+      },
+      "examples": [
+        [
+          [
+            151504,
+            16
+          ],
+          [
+            151506,
+            33
+          ],
+          [
+            151510,
+            44
+          ],
+          [
+            151518,
+            29
+          ],
+          [
+            151521,
+            16
+          ]
+        ],
+        [
+          [
+            151801,
+            33
+          ],
+          [
+            151802,
+            49
+          ],
+          [
+            151803,
+            38
+          ],
+          [
+            151804,
+            33
+          ]
+        ]
+      ]
+    },
+    {
+      "seconds": 5040.0,
+      "cores": 205,
+      "edges": 898,
+      "cyclic_nodes": 33,
+      "reciprocal_pairs": 72,
+      "observed_pairs": 68,
+      "pair_instances": 75216,
+      "anchors": 214,
+      "start_anchors": 214,
+      "loop_anchors": 214,
+      "fixed_match": 202,
+      "fixed_loops": 123,
+      "lengths": {
+        "4": 137,
+        "2": 32,
+        "3": 45
+      },
+      "examples": [
+        [
+          [
+            151504,
+            16
+          ],
+          [
+            151506,
+            33
+          ],
+          [
+            151510,
+            44
+          ],
+          [
+            151518,
+            29
+          ],
+          [
+            151521,
+            16
+          ]
+        ],
+        [
+          [
+            151802,
+            49
+          ],
+          [
+            151803,
+            38
+          ],
+          [
+            151804,
+            35
+          ],
+          [
+            151805,
+            48
+          ],
+          [
+            151811,
+            49
+          ]
+        ]
+      ]
+    }
+  ]
+}
